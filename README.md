@@ -1,7 +1,6 @@
 # Tesla Fractal Toroidal Resonator / TFTR-GoldenTorus
 
 > [!CAUTION]
-> ## ⚠️ HIGH VOLTAGE – DANGER OF DEATH
 > **These files are for education and research documentation only.** This is not a product, a kit or a safety-approved design.
 >
 > - The supply delivers **up to 10 kV DC**. The ring is designed to stay **at or below 3 kV**. Either can kill or cause a fatal secondary accident.
@@ -22,7 +21,7 @@ An open-hardware toroidal resonator: twelve flat double-spiral coils stand like 
 
 ![Vertical section](drawings/GoldenTorus_sheet2_vertical-section_300dpi.png)
 
-*TFTR here means Tesla Fractal Toroidal Resonator. It is unrelated to the Tokamak Fusion Test Reactor.*
+*TFTR here means Tesla Fractal Toroidal Resonator.*
 
 ## The machine in numbers
 
@@ -39,7 +38,7 @@ An open-hardware toroidal resonator: twelve flat double-spiral coils stand like 
 | Ring modes n = 0 … 6 | 604, 543, 445, 381, 346, 328, 322 kHz *(computed)* |
 | Maximum ring voltage | 3 kV |
 
-**Design target:** a predominantly electrostatically charged environment, with the dielectric side dominant. The frequencies are a result of the geometry, not a target.
+**Design target:** this is a project meant to research LMD (Longitudinal Magneto-Dielectric) wave propagation using Eric Dollard analog computer model of a transmission line, Viktor Schauberger's implosion science , Tesla's bifilar coil patented in 1894 (patent 512340) as inductive element, Sacred Geometry and the Golden Ratio aplied to a toroidal array - a predominantly electrostatically charged environment, with the dielectric side dominant. The frequencies are a result of the geometry, not a target.
 
 ## What is here
 
