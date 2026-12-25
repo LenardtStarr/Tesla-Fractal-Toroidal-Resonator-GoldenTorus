@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.stl binary
+*.step -text linguist-vendored
+*.png binary
+*.pdf binary
+*.svg -text linguist-generated

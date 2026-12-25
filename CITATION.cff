@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this project, please credit it as below."
+type: software
+title: "Tesla Fractal Toroidal Resonator / TFTR-GoldenTorus"
+authors:
+  - family-names: Henegar
+    given-names: Bogdan
+repository-code: "https://github.com/LenardtStarr/TFTR-GoldenTorus"
+license: CERN-OHL-P-2.0
+version: 0.1.0
+date-released: 2026-12-25
+keywords:
+  - open hardware
+  - toroidal resonator
+  - Tesla coil
+  - bifilar coil
+  - golden ratio

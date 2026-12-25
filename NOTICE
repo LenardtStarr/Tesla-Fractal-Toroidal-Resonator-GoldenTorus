@@ -1,0 +1,19 @@
+Tesla Fractal Toroidal Resonator / TFTR-GoldenTorus
+Copyright (c) 2026 Bogdan Henegar
+Source location: https://github.com/LenardtStarr/TFTR-GoldenTorus
+
+Hardware design files (hardware/, drawings/) are licensed under the CERN Open Hardware
+Licence Version 2 - Permissive (CERN-OHL-P-2.0). You may redistribute and modify them and
+make products using them under the terms of that licence (see LICENSE).
+
+Documentation (*.md) is licensed under Creative Commons Attribution 4.0 International
+(LICENSES/CC-BY-4.0.txt). Python source files are licensed under the MIT License
+(LICENSES/MIT.txt).
+
+These files are distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF
+MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+Required when you redistribute or build on these files: keep this notice, and if you changed
+anything, add a line saying what you changed and when.
+Requested: credit "Tesla Fractal Toroidal Resonator / TFTR-GoldenTorus by Bogdan Henegar"
+with the source location, in publications, videos and on products.
