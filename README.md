@@ -38,7 +38,7 @@ An open-hardware toroidal resonator: twelve flat double-spiral coils stand like 
 | Ring modes n = 0 … 6 | 604, 543, 445, 381, 346, 328, 322 kHz *(computed)* |
 | Maximum ring voltage | 3 kV |
 
-**Design target:** this is a project meant to research LMD (Longitudinal Magneto-Dielectric) wave propagation using Eric Dollard analog computer model of a transmission line, Viktor Schauberger's implosion science , Tesla's bifilar coil patented in 1894 (patent 512340) as inductive element, Sacred Geometry and the Golden Ratio aplied to a toroidal array - a predominantly electrostatically charged environment, with the dielectric side dominant. The frequencies are a result of the geometry, not a target.
+**Design target:** this is a project meant to research LMD (Longitudinal Magneto-Dielectric) wave propagation using Eric Dollard analog computer model of a transmission line, Viktor Schauberger's implosion science , Tesla's bifilar coil patented in 1894 (patent 512340) as inductive element, Sacred Geometry, fractal distribution and the Golden Ratio aplied to a toroidal array - a predominantly electrostatically charged environment, with the dielectric side dominant. The frequencies are a result of the geometry, not a target.
 
 ## What is here
 
