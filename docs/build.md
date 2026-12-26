@@ -24,11 +24,10 @@ No supports needed for printing. The nine ribs differ slightly, because the spir
 
 ## 3. Wind face A
 
-1. Leave about 20 cm of wire free at the eye. This is the coil's **ring A terminal**.
+1. Leave about 25 cm of wire free at the eye. This is the coil's **ring A terminal**.
 2. Start at rib 9, in the innermost groove, and wind outwards. Seen from above, go from rib 9 to rib 1, 2, 3 and so on.
-3. Wrap one layer of 0.08 mm Kapton around each wire segment that sits in a groove, and press it in.
-4. Between ribs, hold the 2.10 mm gap with short spacers and move them outwards as you go.
-5. Finish at rib 9 in the outermost groove. Leave about 40 cm of wire for the crossover.
+3. Between ribs, hold the 2.10 mm gap with short spacers and move them outwards as you go.
+4. Finish at rib 9 in the outermost groove. Leave about 40 cm of wire for the crossover.
 
 ## 4. Wind face B
 
@@ -36,7 +35,7 @@ No supports needed for printing. The nine ribs differ slightly, because the spir
 2. Lay the 9 long spacers radially between the ribs, narrow end towards the eye.
 3. Wind from the eye outwards again. **Seen from this side the spiral runs the other way round.** The grooves guide it.
 4. Finish at the rim. This end is the coil's **ring B terminal**.
-5. Optional: tie the two faces together through the spacer slots with 0.3 mm Dyneema.
+5. Tie the two faces together through the spacer slots with 0.3 mm Dyneema (multistrand fishing line will do well - just make sure is Dyneema - that is poliethylene).Very good dielectric.Very close to polipropylene - reason why we choosed it to permanently fix mechanically the wire inside the rib grooves by weaving it in between wires and spacer(rib).
 
 ## 5. Join the two faces
 
