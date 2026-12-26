@@ -15,9 +15,9 @@
 
 > [!NOTE]
 > ## 🚧 Work in progress
-> The printed ribs have been print-tested. **The full 12-coil ring has not been built or measured yet.** Electrical values here are computed unless marked *measured*. Build instructions will grow as the device is built. See [docs/status.md](docs/status.md).
+> The printed ribs , long spacers have been print-tested in polipropylene (Fiberlogy clear PP filament - stay away from coloured filament - the pigments can affect the conductivity of the PP filament). **The full 12-coil ring has not been built or measured yet.** Electrical values here are computed unless marked *measured*. Build instructions will grow as the device is built. See [docs/status.md](docs/status.md).
 
-An open-hardware toroidal resonator: twelve flat double-spiral coils stand like turbine blades around a ring, joined by two rings of capacitors and excited by a spark gap. Each coil applies the principle of Nikola Tesla's US Patent 512,340, *Coil for Electro-Magnets*. The proportions follow powers of the golden ratio φ.
+An open-hardware fractal toroidal resonator: twelve flat double-spiral coils stand like turbine blades around a ring, joined following a ladder pattern by two rings of capacitors and excited by a spark gap. Each coil applies the principle of Nikola Tesla's US Patent 512,340, *Coil for Electro-Magnets*. The proportions follow powers of the golden ratio φ.
 
 ![Vertical section](drawings/GoldenTorus_sheet2_vertical-section_300dpi.png)
 
@@ -28,17 +28,17 @@ An open-hardware toroidal resonator: twelve flat double-spiral coils stand like 
 | | |
 |---|---|
 | Coils | 12, one every 30° |
-| Bore / coil / overall diameter | 179.44 / 290.34 / 760.13 mm (φ⁶ / φ⁷ / φ⁹ cm) |
+| Bore / coil / overall diameter | 179.44 / 290.34 / 760.13 mm (φ⁶ / φ⁷ / φ⁹ in cm) |
 | Each coil | two identical 36-turn spirals, face to face, joined in series |
 | Gap between the two spirals | 1.618 mm |
 | Gap between turns | 2.10 mm |
 | Wire | enamelled copper, sold as 1.3 mm, measures 1.40 mm over the enamel |
-| Rail capacitors | 24 × 220 pF, 2000 VDC (12 per ring) |
+| Rail capacitors | 24 × 220 pF, 2000 VDC Wima FKP1 (12 per ring) |
 | Coil inductance / self-capacitance | 654 µH / 70 pF *(computed)* |
 | Ring modes n = 0 … 6 | 604, 543, 445, 381, 346, 328, 322 kHz *(computed)* |
 | Spark gap | 0.8–1.2 mm, firing at 2.5–4 kV |
 
-**Design target:** this is a project meant to research LMD (Longitudinal Magneto-Dielectric) wave propagation using Eric Dollard analog computer model of a transmission line, Viktor Schauberger's implosion science , Tesla's bifilar coil patented in 1894 (patent 512340) as inductive element, Sacred Geometry, fractal distribution and the Golden Ratio aplied to a toroidal array - a predominantly electrostatically charged environment, with the dielectric side dominant. The frequencies are a result of the geometry, not a target.
+**Design target:** this is a project meant to research LMD (Longitudinal Magneto-Dielectric) wave propagation using Eric Dollard analog computer model of a transmission line, Viktor Schauberger's implosion science , Tesla's bifilar coil patented in 1894 (patent 512340) as inductive element, Sacred Geometry, fractal distribution and the Golden Ratio aplied to a toroidal array - a predominantly electrostatically charged environment but below corona inception threshold - we aim to generate localized, high-density electron clusters without triggering a conventional, diffuse electrical breakdown (corona discharge or arc) in the surrounding medium - see the work of Kenneth R. Shoulders and others. The frequencies are a result of the geometry, not a target.
 
 ## What is here
 
