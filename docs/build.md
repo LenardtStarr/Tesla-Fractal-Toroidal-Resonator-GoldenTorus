@@ -11,7 +11,7 @@
 | [Short spacer](../hardware/spacers/stl/TFTR_spacer_short.stl) | as many as you need | reusable | polypropylene | flat |
 | [Cages, nodes 1–9](../hardware/cages/stl) | – | one set of 9 | PLA | floor down |
 
-No supports. The nine ribs differ slightly, because the spiral crosses each one at a different radius. Match the engraved numbers.
+No supports needed for printing. The nine ribs differ slightly, because the spiral crosses each one at a different radius. Match the engraved numbers.
 
 **Print the [grip coupon](../hardware/ribs/stl/TFTR_grip_coupon_v11.stl) first.** It has four grooves per face with a pinch of 0.04, 0.07, 0.10 and 0.13 mm, increasing away from the notch. Choose the one that holds firmly but still seats by finger pressure. The ribs use 0.07; change `PINCH` in the source if your printer needs another value.
 
