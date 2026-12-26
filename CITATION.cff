@@ -7,8 +7,8 @@ authors:
     given-names: Bogdan
 repository-code: "https://github.com/LenardtStarr/TFTR-GoldenTorus"
 license: CERN-OHL-P-2.0
-version: 0.1.0
-date-released: 2026-12-25
+version: 0.1.1
+date-released: 2026-12-26
 keywords:
   - open hardware
   - toroidal resonator

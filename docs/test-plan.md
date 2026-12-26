@@ -17,7 +17,7 @@ Mutual inductance: **about 111 µH**. This one number carries most of the ring m
 
 ## 3. Complete ring at low voltage
 
-1. Check the resistance between 1A and 4B: about 17 MΩ.
+1. Check that the bleeder is connected across 1A and 4B.
 2. Sweep from 200 to 800 kHz at a few volts, feeding 1A–4B. Expected resonances for n = 0 … 6: 604, 543, 445, 381, 346, 328, 322 kHz. With this feed, n = 2 and n = 6 should be weak or absent.
 3. Move a small pickup loop around the ring at each resonance and record amplitude and phase. n = 0 should be equal at all 12 coils.
 
@@ -28,7 +28,7 @@ Mutual inductance: **about 111 µH**. This one number carries most of the ring m
 
 1. Open the gap fully, so that it cannot fire.
 2. Raise the supply slowly while measuring the ring with a high-voltage probe of at least 1 GΩ.
-3. With the supply at maximum the ring must stay **at or below 3.0 kV** (computed 2.77 kV). If not, stop and find the reason.
+3. **Stop at 3.0 kV on the ring** and mark that knob position. Expected at a supply setting of about 3.9 kV (68 MΩ bleeder) or 4.3 kV (47 MΩ). Never go beyond the mark: at full output the ring would reach 7–8 kV.
 4. In the dark, look and listen for corona. There should be none.
 5. Switch off and time the decay. Then discharge the ring.
 

@@ -99,7 +99,7 @@ def titleblock(ax, sheet, title, scale, subtitle="", x0=166, w=124, h=39):
     txt(ax, x0 + 2, 7 + 10.2, subtitle, fs=5.4)
     txt(ax, x0 + w - 40, 7 + 10.2, f"SHEET  {sheet} / 4", fs=7.4, w="bold")
     txt(ax, x0 + 2, 7 + 3.2, "A4 landscape \u00b7 print at 100 % (no fit-to-page)", fs=5.4)
-    txt(ax, x0 + w - 40, 7 + 3.2, "2026-12-25 \u00b7 B. Henegar \u00b7 rev B", fs=5.4)
+    txt(ax, x0 + w - 40, 7 + 3.2, "2026-12-26 \u00b7 B. Henegar \u00b7 rev C", fs=5.4)
 
 def scalebar(ax, x, y, k, real_len, label_scale):
     L = real_len * k
@@ -448,7 +448,7 @@ def resistor(ax, p, L=10, h=2.6, rot=0):
 
 def sheet4():
     fig, ax = new_page(); O = np.array([92.0, 106.0]); ra, rb = 42.0, 66.0
-    txt(ax, 92, 199, "RING WIRING  \u2013  12 coils, 24 rail capacitors, 24 bleed resistors", fs=7.8, ha="center", w="bold")
+    txt(ax, 92, 199, "RING WIRING  \u2013  12 coils, 24 rail capacitors", fs=7.8, ha="center", w="bold")
     txt(ax, 92, 195, "schematic, not to scale; coil 1 drawn at the right, numbering counter-clockwise", fs=5.6, ha="center")
     pt = lambda r, deg: O + r * np.array([math.cos(math.radians(deg)), math.sin(math.radians(deg))])
     for r_, c_ in ((ra, BLUE), (rb, RED)):
@@ -471,33 +471,37 @@ def sheet4():
     f1, f4 = pt(ra, 0), pt(rb, 90)
     for f_, t_, d_ in ((f1, "FEED 1:  1A", (-3, -4.4)), (f4, "FEED 2:  4B", (-15, 5.2))):
         ax.add_patch(Circle(f_, 2.0, fill=False, ec=GRN, lw=0.7 * PT, zorder=8)); txt(ax, f_[0] + d_[0], f_[1] + d_[1], t_, fs=6.4, c=GRN, w="bold", ha="right" if d_[0] == -3 else "center", bg=True, z=9)
-    txt(ax, O[0], O[1] + 5, "every gap in a ring:", fs=5.8, ha="center"); txt(ax, O[0], O[1] + 1.4, "220 pF 2000 V  in parallel with  15 M\u03a9", fs=5.8, ha="center", w="bold"); txt(ax, O[0], O[1] - 2.2, "(12 in ring A + 12 in ring B)", fs=5.8, ha="center")
+    txt(ax, O[0], O[1] + 5, "every gap in a ring:", fs=5.8, ha="center"); txt(ax, O[0], O[1] + 1.4, "one capacitor, 220 pF 2000 V", fs=5.8, ha="center", w="bold"); txt(ax, O[0], O[1] - 2.2, "(12 in ring A + 12 in ring B)", fs=5.8, ha="center")
     # ---- feed circuit
     x0 = 178; txt(ax, x0, 199, "SUPPLY AND SPARK GAP", fs=7.8, w="bold")
     yp, ym = 184, 158
     ax.add_patch(Rectangle((x0, ym - 5), 24, yp - ym + 10, fc="#f3f3f3", ec=BLK, lw=0.5 * PT, zorder=3))
     for i, t_ in enumerate(("HVGD-10", "1\u201310 kV", "\u2264 5 mA")): txt(ax, x0 + 12, 175 - 4 * i, t_, fs=6.2, ha="center", w="bold" if i == 0 else "normal")
     txt(ax, x0 + 22.5, yp, "+", fs=8, ha="right", w="bold"); txt(ax, x0 + 22.5, ym, "\u2212", fs=8, ha="right", w="bold")
-    xg = x0 + 66
-    for y_, nm in ((yp, "R1  22 M\u03a9"), (ym, "R2  22 M\u03a9")):
+    xg = x0 + 66; xb = x0 + 55
+    line(ax, (xb, yp), (xb, 174.5), 0.4); line(ax, (xb, ym), (xb, 167.5), 0.4)
+    ax.add_patch(Rectangle((xb - 1.3, 167.5), 2.6, 7, fc="white", ec=BLK, lw=0.5 * PT, zorder=6))
+    for y_ in (yp, ym): ax.add_patch(Circle((xb, y_), 0.9, fc=BLK, ec=BLK, zorder=6))
+    txt(ax, xb - 2.6, 172.8, "BLEEDER", fs=5.6, ha="right", w="bold"); txt(ax, xb - 2.6, 169.4, "47 or 68 M\u03a9", fs=5.6, ha="right")
+    for y_, nm in ((yp, "R1  10 M\u03a9"), (ym, "R2  10 M\u03a9")):
         line(ax, (x0 + 24, y_), (xg + 26, y_), 0.4); resistor(ax, (x0 + 42, y_)); txt(ax, x0 + 42, y_ + 4, nm, fs=6.0, ha="center", w="bold")
         ax.add_patch(Circle((xg, y_), 0.9, fc=BLK, ec=BLK, zorder=6))
     line(ax, (xg, yp), (xg, 174), 0.6); line(ax, (xg, ym), (xg, 168), 0.6)
     ax.add_patch(Circle((xg, 174), 1.3, fc="#777777", ec=BLK, lw=0.2 * PT, zorder=6)); ax.add_patch(Polygon([(xg - 1.2, 167), (xg + 1.2, 167), (xg, 171.2)], closed=True, fc="#777777", ec=BLK, lw=0.2 * PT, zorder=6))
-    txt(ax, xg - 3, 174.5, "round (+)", fs=5.6, ha="right"); txt(ax, xg - 3, 168.5, "pointed (\u2212)", fs=5.6, ha="right"); txt(ax, xg + 3, 171.5, "SPARK GAP", fs=6.0, w="bold")
+    txt(ax, xg + 3, 175, "round (+)", fs=5.6); txt(ax, xg + 3, 168, "pointed (\u2212)", fs=5.6); txt(ax, xg + 3, 171.5, "SPARK GAP", fs=6.0, w="bold")
     for y_, t_ in ((yp, "to 4B"), (ym, "to 1A")):
         ax.add_patch(Circle((xg + 26, y_), 1.2, fill=False, ec=GRN, lw=0.6 * PT, zorder=8)); txt(ax, xg + 28.5, y_, t_, fs=6.6, c=GRN, w="bold")
     txt(ax, xg + 13, yp - 3.4, "< 10 cm", fs=5.4, ha="center", style="italic"); txt(ax, xg + 13, ym + 3.4, "< 10 cm", fs=5.4, ha="center", style="italic")
     rows = [("OPERATING POINT (computed)", "VALUE"),
             ("maximum voltage anywhere on the ring", "3.0 kV"),
-            ("ring voltage with the supply at 10 kV", "2.77 kV  (limited by R1, R2 and the 24 bleeds)"),
+            ("highest supply setting", "3.8 kV  (at 10 kV, gap not firing: 7 \u2013 8 kV on the ring)"),
             ("recommended firing voltage", "2.0 \u2013 2.4 kV"),
             ("voltage per rail capacitor at 2.25 kV", "750 V  (rated 2000 VDC)"),
             ("highest coil voltage after a 2.25 kV spark", "1.5 kV  (0.76 kV face to face)"),
             ("capacitance seen by the supply", "196 pF + strays"),
             ("energy per spark at 2.25 kV", "0.5 mJ"),
-            ("spark rate at 2.25 kV", "50 \u2013 200 per second for 8.1 \u2013 9.4 kV on the supply"),
-            ("bleed-down after switch-off", "below 50 V in about 15 ms, if all bleeds are intact")]
+            ("spark rate at 2.25 kV", "50 \u2013 180 per second for 2.9 \u2013 3.8 kV on the supply"),
+            ("3 kV limit is kept by", "the supply setting and the gap, not by a component")]
     table(ax, x0, 146, "", rows, [0, 52], rh=3.7, w=110, fs=5.4)
     warn = ["DANGER \u2013 HIGH VOLTAGE. The supply side of R1 and R2 reaches 10 kV.",
             "Switch off, unplug, wait 1 minute, then short BOTH ends of EVERY capacitor",
@@ -511,7 +515,7 @@ def sheet4():
           "steps on the short side, 9 on the long side.",
           "Not yet built or measured. Work in progress."]
     for i, t_ in enumerate(ns): txt(ax, x0, 78 - 3.7 * i, t_, fs=5.5, w="bold" if i == 5 else "normal")
-    titleblock(ax, 4, "WIRING  \u2013  ring, supply, spark gap, bleed resistors", "none (schematic)", "values from simulation/spark_transient.py", x0=176, w=114)
+    titleblock(ax, 4, "WIRING  \u2013  ring, supply, spark gap, safety bleeder", "none (schematic)", "values from simulation/spark_transient.py", x0=176, w=114)
     return fig
 
 if __name__ == "__main__":

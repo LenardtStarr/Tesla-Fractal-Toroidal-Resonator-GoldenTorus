@@ -6,8 +6,8 @@
 
 | Hazard | Where | Why |
 |---|---|---|
-| Electric shock | supply, R1 and R2, both rings, all coils, spark gap | up to 10 kV upstream of R1/R2, up to 3 kV on the ring |
-| Stored charge | each of the 24 rail capacitors | stays after switch-off if a bleed resistor or joint fails |
+| Electric shock | supply, R1 and R2, both rings, all coils, spark gap | up to 10 kV upstream of R1/R2; the ring is meant to stay at or below 3 kV, but **reaches 7–8 kV if the supply is turned up and the gap does not fire** |
+| Stored charge | each of the 24 rail capacitors | the single bleeder sits across the feed; it does not prove that every capacitor is empty |
 | UV light | spark gap | eye and skin injury, also from reflections |
 | Ozone, nitrogen oxides | spark gap | lung irritation |
 | Noise | spark gap | repeated impulses at 50–200 per second |
@@ -19,7 +19,7 @@ At 2.25 kV the ring stores about 0.5 mJ. That is a small amount of energy, but a
 
 ## Rules
 
-1. **3 kV is the limit** anywhere on the ring. The resistors enforce it, so do not change R1, R2 or the bleeds without recalculating ([simulation/charging.py](simulation/charging.py)).
+1. **3 kV is the limit** anywhere on the ring. **No component enforces it: you do, with the supply knob.** Never set the supply above 3.8 kV, and measure the ring with a high-voltage probe. If the bleeder is open or missing, the ring rises to the full supply voltage ([simulation/charging.py](simulation/charging.py)).
 2. Never work alone. The second person knows where the switch is and knows CPR.
 3. Nobody with a pacemaker, insulin pump or other implant in the room.
 4. One hand behind your back near live parts. No rings, watches or necklaces. Dry floor, insulating mat, closed shoes.
@@ -34,7 +34,7 @@ At 2.25 kV the ring stores about 0.5 mJ. That is a small amount of energy, but a
 
 1. Turn the supply to minimum and switch it off.
 2. **Unplug it.**
-3. Wait **1 minute**. With all bleeds intact the ring falls below 50 V in about 15 ms. The wait covers faults.
+3. Wait **1 minute**. With the bleeder intact the feed falls below 50 V in about 0.06 s. The wait does not replace steps 4 to 8.
 4. Clip the discharge stick's lead to protective earth.
 5. Touch the stick to **both feed points (1A and 4B)**.
 6. Touch it to **all 12 junctions of ring A, then all 12 of ring B**. The feeds alone do not prove that the capacitors between them are empty.
@@ -45,7 +45,8 @@ At 2.25 kV the ring stores about 0.5 mJ. That is a small amount of energy, but a
 
 ## Checks before each session
 
-- [ ] Resistance between the feeds 1A and 4B, supply disconnected and everything discharged: **about 17 MΩ**. A reading near 21 MΩ or higher means a bleed is open: **do not power up**, because the ring could then exceed 3 kV. Your meter must read above 20 MΩ.
+- [ ] Bleeder resistor connected across 1A and 4B and undamaged.
+- [ ] Supply knob at minimum before switching on.
 - [ ] No damaged enamel, burrs, dust or moisture on coils and spacers.
 - [ ] Feeds and coil leads at least 10 mm from each other and from everything else.
 - [ ] Electrodes tight, gap set with a feeler gauge.

@@ -25,14 +25,14 @@
 | Part | Quantity | Notes | Source | € |
 |---|---|---|---|---|
 | WIMA FKP 1, 220 pF, 2000 VDC / 700 VAC, PCM 15 | 24 + 2 spare | part no. FKP1U002204B00…; tolerance 5 % preferred, sort 10 % parts by measured value | electronics distributor |  |
-| Vishay VR37, 15 MΩ, 1 %, 3500 V | 24 + 4 spare | one across every capacitor; sets the 3 kV limit | electronics distributor |  |
 
 ## Supply
 
 | Part | Quantity | Notes | Source | € |
 |---|---|---|---|---|
 | HVGD-10 high-voltage generator, 1–10 kV, 5 mA | 1 |  | hv-experimental.com | 90 |
-| High-voltage resistor 55 kV, 15 W, 22 MΩ (HVR_55KV15W) | 2 | R1 and R2 | hv-experimental.com | 30 |
+| High-voltage resistor 25 kV, 5 W, 10 MΩ, 1 % | 2 | R1 and R2, charging, one per supply lead | hv-experimental.com | 14 |
+| High-voltage resistor 55 kV, 15 W, 47 or 68 MΩ, 1 % | 1 | safety bleeder across the feed, 1A to 4B | hv-experimental.com | 15 |
 | High-voltage silicone cable, 40 kV | about 3 m | supply side and crossovers | hv-experimental.com | 15 |
 
 ## Spark gap
@@ -48,7 +48,6 @@
 |---|---|---|---|---|
 | High-voltage probe, at least 10 kV DC, 1 GΩ or more | 1 | needed to check the 3 kV limit |  |  |
 | Grounded discharge stick with 100 kΩ high-voltage resistor | 1 | see SAFETY.md; the 25 kV, 5 W, 100 kΩ resistor from hv-experimental.com (€7) fits | build | 7 |
-| Meter that reads above 20 MΩ | 1 | bleed-resistor check before each session |  |  |
 | UV-blocking glasses, hearing protection, insulating mat, emergency stop | 1 set |  |  |  |
 | LCR meter, VNA or signal generator, oscilloscope with pickup loop | 1 | low-voltage tests |  |  |
 
@@ -57,7 +56,7 @@ Still missing: the frame for the coils and the mounts for the two capacitor ring
 ## Why these parts
 
 - **HVGD-10, not HVGD-30 or HVGD-60.** The ring may never exceed 3 kV. The 30 kV generator *starts* at 3 kV, so it has no usable range here, and a resistor fault would put far more voltage and power on the ring. The 10 kV unit covers the whole range.
-- **22 MΩ charging resistors.** With 1 MΩ the ring, only about 200 pF, would recharge far too fast and the gap would tend to arc. With 10 MΩ, 50 and 200 sparks per second would lie almost at the same knob position.
-- **A bleed on every capacitor, not one across the feed.** A single bleed cannot empty the capacitors between other coils. The 24 bleeds also set the voltage limit.
-- **WIMA FKP 1, 2000 VDC.** With the 1A–4B feed each capacitor sees at most 0.92 kV when the ring is at 2.77 kV. Loss at the ring's frequencies is not specified in the datasheet and needs measuring.
+- **10 MΩ charging resistors.** With 1 MΩ the ring, only about 200 pF, would recharge far too fast and the gap would tend to arc.
+- **One 47 or 68 MΩ bleeder across the feed.** High enough not to load the charging path. It does not limit the voltage: the supply setting does, see [wiring](../docs/wiring.md#staying-below-3-kv).
+- **WIMA FKP 1, 2000 VDC.** With the 1A–4B feed each capacitor sees at most 1.0 kV when the ring is at 3 kV. Loss at the ring's frequencies is not specified in the datasheet and needs measuring.
 - **Not needed:** 20 kV pulse capacitors (220 nF at 3 kV holds about 1 J, some 2000 times the ring's energy), high-voltage diodes, MOSFET switches, 50 W and 100 W resistors.

@@ -4,7 +4,7 @@
 > **These files are for education and research documentation only.** This is not a product, a kit or a safety-approved design.
 >
 > - The supply delivers **up to 10 kV DC**. The ring is designed to stay **at or below 3 kV**. Either can kill or cause a fatal secondary accident.
-> - **Capacitors stay charged after switch-off.** A failed bleed resistor or a broken joint can leave any one of the 24 charged.
+> - **Capacitors stay charged after switch-off.** The bleeder resistor sits across the feed only. Never assume that any of the 24 is empty.
 > - The spark gap emits **UV light**, **ozone and nitrogen oxides**, loud noise and strong **radio interference**.
 >
 > **Before touching anything, every time:** switch off → unplug → wait 1 minute → short **both ends of every capacitor** with a grounded discharge stick → leave the grounding clip on while you work.
@@ -48,7 +48,7 @@ An open-hardware toroidal resonator: twelve flat double-spiral coils stand like 
 | [`hardware/`](hardware) | ribs (v11), winding cages, spacers as STEP, STL and CadQuery source |
 | [`hardware/BOM.md`](hardware/BOM.md) | parts list, also as [CSV](hardware/BOM.csv) |
 | [`docs/geometry.md`](docs/geometry.md) | all dimensions and where they come from |
-| [`docs/wiring.md`](docs/wiring.md) | the circuit, why it is wired this way, and how 3 kV is enforced |
+| [`docs/wiring.md`](docs/wiring.md) | the circuit, why it is wired this way, and how to stay below 3 kV |
 | [`docs/build.md`](docs/build.md) | printing, winding and ring assembly so far |
 | [`docs/test-plan.md`](docs/test-plan.md) | measurements, from first coil to first spark |
 | [`simulation/`](simulation) | Python models behind the computed values |

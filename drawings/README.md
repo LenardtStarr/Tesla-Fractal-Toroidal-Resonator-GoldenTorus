@@ -1,4 +1,4 @@
-# Drawings, rev B
+# Drawings, rev C
 
 A4 landscape. **Print at 100 %**, not "fit to page", and check the scale bar.
 
