@@ -5,9 +5,9 @@ title: "Tesla Fractal Toroidal Resonator / TFTR-GoldenTorus"
 authors:
   - family-names: Henegar
     given-names: Bogdan
-repository-code: "https://github.com/LenardtStarr/TFTR-GoldenTorus"
+repository-code: "https://github.com/LenardtStarr/Tesla-Fractal-Toroidal-Resonator-GoldenTorus"
 license: CERN-OHL-P-2.0
-version: 0.1.1
+version: 0.1.2
 date-released: 2026-12-26
 keywords:
   - open hardware

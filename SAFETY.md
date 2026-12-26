@@ -6,7 +6,7 @@
 
 | Hazard | Where | Why |
 |---|---|---|
-| Electric shock | supply, R1 and R2, both rings, all coils, spark gap | up to 3 kV, the highest supply setting used |
+| Electric shock | supply, R1 and R2, both rings, all coils, spark gap | 2.5–4 kV on the ring, and more on the supply side of R1 and R2 |
 | Stored charge | each of the 24 rail capacitors | the single bleeder sits across the feed; it does not prove that every capacitor is empty |
 | UV light | spark gap | eye and skin injury, also from reflections |
 | Ozone, nitrogen oxides | spark gap | lung irritation |
@@ -15,11 +15,11 @@
 | Radio interference | whole device | can upset medical implants and electronics, and may be illegal outside a shielded room |
 | Tungsten and wire dust | grinding electrodes, stripping enamel | do not inhale; avoid thoriated (red-tip) rods, which are radioactive |
 
-At 2.25 kV the ring stores about 0.5 mJ. That is a small amount of energy, but a shock can still make you fall or pull equipment onto yourself. The upstream supply can deliver several milliamps continuously. **Treat every conductor as lethal.** If you add a storage capacitor, the stored energy can become directly lethal. This design does not use one.
+At 4 kV the ring stores about 1.6 mJ. That is a small amount of energy, but a shock can still make you fall or pull equipment onto yourself. The upstream supply can deliver several milliamps continuously. **Treat every conductor as lethal.** If you add a storage capacitor, the stored energy can become directly lethal. This design does not use one.
 
 ## Rules
 
-1. **3 kV is the limit, and the adjustable supply is never set above it.** The knob can go higher and its scale is approximate, so find the 3 kV position with a high-voltage probe and mark it.
+1. **The ring works at 2.5–4 kV.** Watch it with a high-voltage probe. If it passes 4 kV and the gap has not fired, turn the supply down, switch off, discharge and narrow the gap.
 2. Never work alone. The second person knows where the switch is and knows CPR.
 3. Nobody with a pacemaker, insulin pump or other implant in the room.
 4. One hand behind your back near live parts. No rings, watches or necklaces. Dry floor, insulating mat, closed shoes.
@@ -34,7 +34,7 @@ At 2.25 kV the ring stores about 0.5 mJ. That is a small amount of energy, but a
 
 1. Turn the supply to minimum and switch it off.
 2. **Unplug it.**
-3. Wait **1 minute**. With the bleeder intact the feed falls below 50 V in about 0.06 s. The wait does not replace steps 4 to 8.
+3. Wait **1 minute**. With the bleeder intact the feed falls below 50 V in under 0.1 s. The wait does not replace steps 4 to 8.
 4. Clip the discharge stick's lead to protective earth.
 5. Touch the stick to **both feed points (1A and 4B)**.
 6. Touch it to **all 12 junctions of ring A, then all 12 of ring B**. The feeds alone do not prove that the capacitors between them are empty.

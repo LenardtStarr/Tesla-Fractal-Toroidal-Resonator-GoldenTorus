@@ -3,7 +3,7 @@
 > [!CAUTION]
 > **These files are for education and research documentation only.** This is not a product, a kit or a safety-approved design.
 >
-> - The adjustable supply (1–10 kV DC) is used **at 3 kV or less**. That can still kill or cause a fatal secondary accident.
+> - The spark gap fires at **2.5–4 kV**, and the adjustable supply (1–10 kV DC) is set above that. This can kill or cause a fatal secondary accident.
 > - **Capacitors stay charged after switch-off.** The bleeder resistor sits across the feed only. Never assume that any of the 24 is empty.
 > - The spark gap emits **UV light**, **ozone and nitrogen oxides**, loud noise and strong **radio interference**.
 >
@@ -36,7 +36,7 @@ An open-hardware toroidal resonator: twelve flat double-spiral coils stand like 
 | Rail capacitors | 24 × 220 pF, 2000 VDC (12 per ring) |
 | Coil inductance / self-capacitance | 654 µH / 70 pF *(computed)* |
 | Ring modes n = 0 … 6 | 604, 543, 445, 381, 346, 328, 322 kHz *(computed)* |
-| Maximum ring voltage | 3 kV |
+| Spark gap | 0.8–1.2 mm, firing at 2.5–4 kV |
 
 **Design target:** this is a project meant to research LMD (Longitudinal Magneto-Dielectric) wave propagation using Eric Dollard analog computer model of a transmission line, Viktor Schauberger's implosion science , Tesla's bifilar coil patented in 1894 (patent 512340) as inductive element, Sacred Geometry, fractal distribution and the Golden Ratio aplied to a toroidal array - a predominantly electrostatically charged environment, with the dielectric side dominant. The frequencies are a result of the geometry, not a target.
 
@@ -48,7 +48,7 @@ An open-hardware toroidal resonator: twelve flat double-spiral coils stand like 
 | [`hardware/`](hardware) | ribs (v11), winding cages, spacers as STEP, STL and CadQuery source |
 | [`hardware/BOM.md`](hardware/BOM.md) | parts list, also as [CSV](hardware/BOM.csv) |
 | [`docs/geometry.md`](docs/geometry.md) | all dimensions and where they come from |
-| [`docs/wiring.md`](docs/wiring.md) | the circuit, why it is wired this way, and how to stay below 3 kV |
+| [`docs/wiring.md`](docs/wiring.md) | the circuit, why it is wired this way, and the supply settings |
 | [`docs/build.md`](docs/build.md) | printing, winding and ring assembly so far |
 | [`docs/test-plan.md`](docs/test-plan.md) | measurements, from first coil to first spark |
 | [`simulation/`](simulation) | Python models behind the computed values |
@@ -67,6 +67,6 @@ Free to download, build, modify and sell, including commercially. **Please credi
 
 Suggested credit:
 
-> Based on *Tesla Fractal Toroidal Resonator / TFTR-GoldenTorus* by Bogdan Henegar, https://github.com/LenardtStarr/TFTR-GoldenTorus
+> Based on *Tesla Fractal Toroidal Resonator / TFTR-GoldenTorus* by Bogdan Henegar, https://github.com/LenardtStarr/Tesla-Fractal-Toroidal-Resonator-GoldenTorus
 
 GitHub's **Cite this repository** button gives the same in BibTeX and APA. The notices you must keep are in [NOTICE](NOTICE).

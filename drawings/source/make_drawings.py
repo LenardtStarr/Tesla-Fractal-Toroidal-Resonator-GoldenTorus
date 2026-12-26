@@ -476,7 +476,7 @@ def sheet4():
     x0 = 178; txt(ax, x0, 199, "SUPPLY AND SPARK GAP", fs=7.8, w="bold")
     yp, ym = 184, 158
     ax.add_patch(Rectangle((x0, ym - 5), 24, yp - ym + 10, fc="#f3f3f3", ec=BLK, lw=0.5 * PT, zorder=3))
-    for i, t_ in enumerate(("HVGD-10", "set to \u2264 3 kV", "(adj. 1\u201310 kV)")): txt(ax, x0 + 12, 175 - 4 * i, t_, fs=6.2, ha="center", w="bold" if i == 0 else "normal")
+    for i, t_ in enumerate(("HVGD-10", "adjustable", "1\u201310 kV")): txt(ax, x0 + 12, 175 - 4 * i, t_, fs=6.2, ha="center", w="bold" if i == 0 else "normal")
     txt(ax, x0 + 22.5, yp, "+", fs=8, ha="right", w="bold"); txt(ax, x0 + 22.5, ym, "\u2212", fs=8, ha="right", w="bold")
     xg = x0 + 66; xb = x0 + 55
     line(ax, (xb, yp), (xb, 174.5), 0.4); line(ax, (xb, ym), (xb, 167.5), 0.4)
@@ -493,17 +493,16 @@ def sheet4():
         ax.add_patch(Circle((xg + 26, y_), 1.2, fill=False, ec=GRN, lw=0.6 * PT, zorder=8)); txt(ax, xg + 28.5, y_, t_, fs=6.6, c=GRN, w="bold")
     txt(ax, xg + 13, yp - 3.4, "< 10 cm", fs=5.4, ha="center", style="italic"); txt(ax, xg + 13, ym + 3.4, "< 10 cm", fs=5.4, ha="center", style="italic")
     rows = [("OPERATING POINT (computed)", "VALUE"),
-            ("maximum voltage anywhere on the ring", "3.0 kV"),
-            ("highest supply setting", "3.0 kV  (supply adjustable 1 \u2013 10 kV)"),
-            ("recommended firing voltage", "about 2.0 kV"),
-            ("voltage per rail capacitor at 2.0 kV", "670 V  (rated 2000 VDC)"),
-            ("highest coil voltage after a 2.0 kV spark", "1.35 kV  (0.68 kV face to face)"),
+            ("spark gap", "0.8 \u2013 1.2 mm"),
+            ("firing voltage", "2.5 \u2013 4 kV"),
+            ("supply setting, 100 sparks per second", "3.4 \u2013 5.9 kV  (supply adjustable 1 \u2013 10 kV)"),
+            ("spark rate", "50 \u2013 200 per second, set with the supply"),
+            ("voltage per rail capacitor at 4 kV", "1.33 kV  (rated 2000 VDC)"),
+            ("highest coil voltage after a 4 kV spark", "2.7 kV  (1.35 kV face to face)"),
             ("capacitance seen by the supply", "196 pF + strays"),
-            ("energy per spark at 2.0 kV", "0.4 mJ"),
-            ("spark rate at 2.0 kV, supply at 3.0 kV", "115 per second (47 M\u03a9) or 158 (68 M\u03a9)"),
-            ("ring voltage, supply at 3.0 kV, gap not firing", "2.1 kV (47 M\u03a9) or 2.3 kV (68 M\u03a9)")]
+            ("energy per spark, 2.5 \u2013 4 kV", "0.6 \u2013 1.6 mJ")]
     table(ax, x0, 146, "", rows, [0, 52], rh=3.7, w=110, fs=5.4)
-    warn = ["DANGER \u2013 HIGH VOLTAGE. Up to 3 kV. This can kill.",
+    warn = ["DANGER \u2013 HIGH VOLTAGE. The ring works at 2.5 \u2013 4 kV. This can kill.",
             "Switch off, unplug, wait 1 minute, then short BOTH ends of EVERY capacitor",
             "with a grounded discharge stick before touching anything. See SAFETY.md."]
     ax.add_patch(Rectangle((x0 - 1, 86), 111, 15, fc="#fdecea", ec=RED, lw=0.6 * PT, zorder=1))
@@ -513,7 +512,7 @@ def sheet4():
           "one needs two feeds a quarter period apart.",
           "At DC each coil is a short circuit, so 1A\u20131B and 4A\u20134B charge together: 3 capacitor",
           "steps on the short side, 9 on the long side.",
-          "Not yet built or measured. Work in progress."]
+          "Experimental design. Not yet built or measured."]
     for i, t_ in enumerate(ns): txt(ax, x0, 78 - 3.7 * i, t_, fs=5.5, w="bold" if i == 5 else "normal")
     titleblock(ax, 4, "WIRING  \u2013  ring, supply, spark gap, safety bleeder", "none (schematic)", "values from simulation/spark_transient.py", x0=176, w=114)
     return fig

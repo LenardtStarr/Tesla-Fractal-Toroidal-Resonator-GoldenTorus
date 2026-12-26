@@ -27,14 +27,14 @@ Mutual inductance: **about 111 µH**. This one number carries most of the ring m
 > From here on [SAFETY.md](../SAFETY.md) applies in full.
 
 1. Open the gap fully, so that it cannot fire.
-2. Before connecting the ring, find the 3 kV position of the supply knob with the probe and mark it. Then raise the supply slowly while measuring the ring with a high-voltage probe of at least 1 GΩ.
-3. **Stop at a supply setting of 3 kV.** The ring should then read about 2.1 kV (47 MΩ bleeder) or 2.3 kV (68 MΩ).
+2. Raise the supply slowly while measuring the ring with a high-voltage probe of at least 1 GΩ.
+3. **Stop when the ring reads 4 kV.** Expected at a supply setting of about 5.7 kV (47 MΩ bleeder) or 5.2 kV (68 MΩ).
 4. In the dark, look and listen for corona. There should be none.
 5. Switch off and time the decay. Then discharge the ring.
 
 ## 5. First spark
 
-1. Set the gap to 0.3 mm and find the firing voltage. Open it step by step until it fires at about 2.0 kV, always switched off and discharged in between.
+1. Set the gap to 0.8 mm and find the firing voltage. Widen it step by step, up to 1.2 mm, within a firing voltage of 2.5–4 kV. Always switch off and discharge in between.
 2. Single sparks first. Record the ring-down with a pickup loop near the ring, not connected to it.
 3. Then 50, 100 and 200 sparks per second, a few seconds at a time. Check electrode, resistor and capacitor temperatures after each run, once discharged.
 

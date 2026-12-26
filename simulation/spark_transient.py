@@ -21,7 +21,7 @@ from scipy.linalg import expm
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL = json.load(open(os.path.join(HERE, "coil_model.json")))["spiral"]
-V_FIRE = 2250.0                      # every voltage scales in proportion
+V_FIRE = 4000.0                      # every voltage scales in proportion
 N, CR = 12, 220e-12
 L0, CEQ = MODEL["L_uH"] * 1e-6, MODEL["Ceq_pF"] * 1e-12
 MUT = [m * 1e-6 for m in MODEL["M_uH_30_to_180deg"]]

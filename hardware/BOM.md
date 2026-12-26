@@ -30,7 +30,7 @@
 
 | Part | Quantity | Notes | Source | € |
 |---|---|---|---|---|
-| HVGD-10 high-voltage generator, adjustable 1–10 kV, 5 mA | 1 | set to 3 kV or less | hv-experimental.com | 90 |
+| HVGD-10 high-voltage generator, adjustable 1–10 kV, 5 mA | 1 | see docs/wiring.md for settings | hv-experimental.com | 90 |
 | High-voltage resistor 25 kV, 5 W, 10 MΩ, 1 % | 2 | R1 and R2, charging, one per supply lead | hv-experimental.com | 14 |
 | High-voltage resistor 55 kV, 15 W, 47 or 68 MΩ, 1 % | 1 | safety bleeder across the feed, 1A to 4B | hv-experimental.com | 15 |
 | High-voltage silicone cable, 40 kV | about 3 m | supply side and crossovers | hv-experimental.com | 15 |
@@ -46,7 +46,7 @@
 
 | Part | Quantity | Notes | Source | € |
 |---|---|---|---|---|
-| High-voltage probe, at least 10 kV DC, 1 GΩ or more | 1 | needed to check the 3 kV limit |  |  |
+| High-voltage probe, at least 10 kV DC, 1 GΩ or more | 1 | needed to measure the ring voltage |  |  |
 | Grounded discharge stick with 100 kΩ high-voltage resistor | 1 | see SAFETY.md; the 25 kV, 5 W, 100 kΩ resistor from hv-experimental.com (€7) fits | build | 7 |
 | UV-blocking glasses, hearing protection, insulating mat, emergency stop | 1 set |  |  |  |
 | LCR meter, VNA or signal generator, oscilloscope with pickup loop | 1 | low-voltage tests |  |  |
@@ -55,8 +55,8 @@ Still missing: the frame for the coils and the mounts for the two capacitor ring
 
 ## Why these parts
 
-- **HVGD-10, not HVGD-30 or HVGD-60.** The ring may never exceed 3 kV. The 30 kV generator *starts* at 3 kV, so it has no usable range here, and a resistor fault would put far more voltage and power on the ring. The HVGD-10 is adjustable from 1 kV and covers the whole range.
+- **HVGD-10, not HVGD-30 or HVGD-60.** The gap fires at 2.5–4 kV. The HVGD-10 is adjustable from 1 to 10 kV and covers the whole range. The 30 kV generator starts at 3 kV.
 - **10 MΩ charging resistors.** With 1 MΩ the ring, only about 200 pF, would recharge far too fast and the gap would tend to arc.
-- **One 47 or 68 MΩ bleeder across the feed.** High enough not to load the charging path. The voltage is limited by the supply setting, see [wiring](../docs/wiring.md#staying-below-3-kv).
-- **WIMA FKP 1, 2000 VDC.** With the 1A–4B feed each capacitor sees at most 1.0 kV when the ring is at 3 kV. Loss at the ring's frequencies is not specified in the datasheet and needs measuring.
-- **Not needed:** 20 kV pulse capacitors (220 nF at 3 kV holds about 1 J, some 2000 times the ring's energy), high-voltage diodes, MOSFET switches, 50 W and 100 W resistors.
+- **One 47 or 68 MΩ bleeder across the feed.** High enough not to load the charging path. For supply settings see [wiring](../docs/wiring.md#supply-settings).
+- **WIMA FKP 1, 2000 VDC.** With the 1A–4B feed each capacitor sees at most 1.33 kV when the ring is at 4 kV. Loss at the ring's frequencies is not specified in the datasheet and needs measuring.
+- **Not needed:** 20 kV pulse capacitors (220 nF at 4 kV holds about 1.8 J, some 1000 times the ring's energy), high-voltage diodes, MOSFET switches, 50 W and 100 W resistors.
