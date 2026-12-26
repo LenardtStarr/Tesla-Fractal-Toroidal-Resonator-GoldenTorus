@@ -25,7 +25,7 @@ No supports needed for printing. The nine ribs differ slightly, because the spir
 ## 3. Wind face A
 
 1. Leave about 25 cm of wire free at the eye. This is the coil's **ring A terminal**.
-2. Start at rib 9, in the innermost groove, and wind outwards. Seen from above, go from rib 9 to rib 1, 2, 3 and so on.
+2. Start at rib 9, in the innermost groove, and wind outwards counter clockwise - winding direction is a tunning knob for the direction of energy flow - this will impact directly the field vortex behaviour once the machine is operational. Seen from above, go from rib 9 to rib 1, 2, 3 and so on.
 3. Between ribs, hold the 2.10 mm gap with short spacers and move them outwards as you go.
 4. Finish at rib 9 in the outermost groove. Leave about 40 cm of wire for the crossover.
 
@@ -39,13 +39,13 @@ No supports needed for printing. The nine ribs differ slightly, because the spir
 
 ## 5. Join the two faces
 
-Connect the **outer end of face A** to the **inner end of face B**. Scrape the enamel, solder, smooth the joint and insulate it. Route the crossover at least 10 mm from the turns, in high-voltage silicone wire. It carries half the coil voltage.
+Connect the **outer end of face (conductor) B** to the **inner end of face (conductor) A**. Scrape the enamel, solder, smooth the joint and insulate it. Route the wire from the end of conductor A at the inner bore of the coil to the crossover point and the series connection between conductor A and conductor B, in 1.75 mm PTFE tubing (the one used as filament guide in 3D printers). It carries half the coil voltage.
 
 **Check:** the resistance from terminal to terminal should be about 0.5 Ω. Then measure the inductance. The computed value is about 650 µH; **if you get close to zero, face B is wound or joined the wrong way round.**
 
 ## 6. Ring
 
-Follow [wiring.md](wiring.md). Mount all twelve coils the same way round. Keep joints smooth and round, without points.
+Follow [wiring.md](wiring.md). Mount all twelve coils vertically spaced 30 degrees the same way round. Keep joints smooth and round, all connections should land close to the equatorial plane of the torus.
 
 ## 7. First power-up
 
