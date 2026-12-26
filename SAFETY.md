@@ -6,7 +6,7 @@
 
 | Hazard | Where | Why |
 |---|---|---|
-| Electric shock | supply, R1 and R2, both rings, all coils, spark gap | up to 10 kV upstream of R1/R2; the ring is meant to stay at or below 3 kV, but **reaches 7–8 kV if the supply is turned up and the gap does not fire** |
+| Electric shock | supply, R1 and R2, both rings, all coils, spark gap | up to 3 kV, the highest supply setting used |
 | Stored charge | each of the 24 rail capacitors | the single bleeder sits across the feed; it does not prove that every capacitor is empty |
 | UV light | spark gap | eye and skin injury, also from reflections |
 | Ozone, nitrogen oxides | spark gap | lung irritation |
@@ -19,7 +19,7 @@ At 2.25 kV the ring stores about 0.5 mJ. That is a small amount of energy, but a
 
 ## Rules
 
-1. **3 kV is the limit** anywhere on the ring. **No component enforces it: you do, with the supply knob.** Never set the supply above 3.8 kV, and measure the ring with a high-voltage probe. If the bleeder is open or missing, the ring rises to the full supply voltage ([simulation/charging.py](simulation/charging.py)).
+1. **3 kV is the limit, and the adjustable supply is never set above it.** The knob can go higher and its scale is approximate, so find the 3 kV position with a high-voltage probe and mark it.
 2. Never work alone. The second person knows where the switch is and knows CPR.
 3. Nobody with a pacemaker, insulin pump or other implant in the room.
 4. One hand behind your back near live parts. No rings, watches or necklaces. Dry floor, insulating mat, closed shoes.

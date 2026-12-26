@@ -30,7 +30,7 @@
 
 | Part | Quantity | Notes | Source | € |
 |---|---|---|---|---|
-| HVGD-10 high-voltage generator, 1–10 kV, 5 mA | 1 |  | hv-experimental.com | 90 |
+| HVGD-10 high-voltage generator, adjustable 1–10 kV, 5 mA | 1 | set to 3 kV or less | hv-experimental.com | 90 |
 | High-voltage resistor 25 kV, 5 W, 10 MΩ, 1 % | 2 | R1 and R2, charging, one per supply lead | hv-experimental.com | 14 |
 | High-voltage resistor 55 kV, 15 W, 47 or 68 MΩ, 1 % | 1 | safety bleeder across the feed, 1A to 4B | hv-experimental.com | 15 |
 | High-voltage silicone cable, 40 kV | about 3 m | supply side and crossovers | hv-experimental.com | 15 |
@@ -55,8 +55,8 @@ Still missing: the frame for the coils and the mounts for the two capacitor ring
 
 ## Why these parts
 
-- **HVGD-10, not HVGD-30 or HVGD-60.** The ring may never exceed 3 kV. The 30 kV generator *starts* at 3 kV, so it has no usable range here, and a resistor fault would put far more voltage and power on the ring. The 10 kV unit covers the whole range.
+- **HVGD-10, not HVGD-30 or HVGD-60.** The ring may never exceed 3 kV. The 30 kV generator *starts* at 3 kV, so it has no usable range here, and a resistor fault would put far more voltage and power on the ring. The HVGD-10 is adjustable from 1 kV and covers the whole range.
 - **10 MΩ charging resistors.** With 1 MΩ the ring, only about 200 pF, would recharge far too fast and the gap would tend to arc.
-- **One 47 or 68 MΩ bleeder across the feed.** High enough not to load the charging path. It does not limit the voltage: the supply setting does, see [wiring](../docs/wiring.md#staying-below-3-kv).
+- **One 47 or 68 MΩ bleeder across the feed.** High enough not to load the charging path. The voltage is limited by the supply setting, see [wiring](../docs/wiring.md#staying-below-3-kv).
 - **WIMA FKP 1, 2000 VDC.** With the 1A–4B feed each capacitor sees at most 1.0 kV when the ring is at 3 kV. Loss at the ring's frequencies is not specified in the datasheet and needs measuring.
 - **Not needed:** 20 kV pulse capacitors (220 nF at 3 kV holds about 1 J, some 2000 times the ring's energy), high-voltage diodes, MOSFET switches, 50 W and 100 W resistors.

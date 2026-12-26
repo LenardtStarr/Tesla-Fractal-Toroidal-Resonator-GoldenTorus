@@ -1,7 +1,7 @@
 # Wiring
 
 > [!CAUTION]
-> Read [SAFETY.md](../SAFETY.md) first. The supply reaches 10 kV and the ring up to 3 kV.
+> Read [SAFETY.md](../SAFETY.md) first. The supply is set to 3 kV or less, which can still be lethal.
 
 ![Wiring](../drawings/GoldenTorus_sheet4_wiring_300dpi.png)
 
@@ -28,7 +28,7 @@ No separate storage capacitor is needed. **The ring's own capacitors are the sto
 
 ## Why coil 1 to coil 4
 
-[`simulation/spark_transient.py`](../simulation/spark_transient.py) compares the options. All values are computed for a 2.25 kV spark that goes out quickly:
+[`simulation/spark_transient.py`](../simulation/spark_transient.py) compares the options. All values are computed for a 2.25 kV spark that goes out quickly. They scale in proportion to the firing voltage:
 
 | Feed | Highest coil voltage | Voltage per capacitor | Share in n = 0 | Share in n = 1 |
 |---|---|---|---|---|
@@ -45,31 +45,23 @@ No separate storage capacitor is needed. **The ring's own capacitors are the sto
 
 ## Staying below 3 kV
 
-**No component holds the ring at 3 kV.** The limit is kept by the supply setting and by the spark gap firing below it. Values from [`simulation/charging.py`](../simulation/charging.py), computed:
+The supply is adjustable from 1 to 10 kV and is **set to 3 kV or less**. The ring then cannot charge above 3 kV. Its scale is approximate, so find the 3 kV position with a high-voltage probe and mark it.
 
-| Bleeder | Supply setting that gives 3.0 kV when the gap does not fire | Ring voltage if the supply is turned to 10 kV and the gap does not fire |
-|---|---|---|
-| 47 MΩ | 4.3 kV | **7.0 kV** |
-| 68 MΩ | 3.9 kV | **7.7 kV** |
+At a supply setting of 3 kV, computed with [`simulation/charging.py`](../simulation/charging.py):
 
-- **Never set the supply above 3.8 kV.** At 7 kV and more, the capacitors near the feed exceed their 2000 V rating.
-- If the bleeder is open or missing, the ring rises to the full supply voltage.
-- The supply is unregulated and its scale is approximate. Measure the ring with a high-voltage probe.
-
-| Gap fires at | Energy | Supply for 50 / 100 / 200 sparks per second, 47 MΩ | The same, 68 MΩ |
+| Bleeder | Ring charges to | Sparks per second with the gap firing at 1.75 kV | at 2.0 kV |
 |---|---|---|---|
-| 2.00 kV | 0.41 mJ | 2.9 / 2.9 / 3.5 kV | 2.6 / 2.7 / 3.3 kV |
-| **2.25 kV** | **0.52 mJ** | **3.2 / 3.3 / 3.9 kV** | **2.9 / 3.0 / 3.7 kV** |
-| 2.40 kV | 0.59 mJ | 3.4 / 3.5 / 4.2 kV | 3.1 / 3.3 / 3.9 kV |
+| 47 MΩ | 2.10 kV | 195 | 115 |
+| 68 MΩ | 2.32 kV | 224 | 158 |
 
-Settings above 3.8 kV are shown for completeness only: use a lower spark rate instead.
+A lower supply setting gives a lower spark rate. One spark at 2.0 kV releases about 0.4 mJ.
 
 ## The spark gap
 
 - Two **2.4 mm tungsten TIG rods**, pure (green) or lanthanated (gold, blue). No thoriated rods (red).
 - Pointed electrode on the negative side, rounded one on the positive side.
 - Polypropylene holder, with at least 15–20 mm of bare rod between the arc and the plastic.
-- **Start at 0.3 mm** and open in 0.05 mm steps until it fires at 2.0–2.4 kV. Shape and air decide the exact distance. **If the gap is too wide it does not fire and the ring keeps rising with the supply setting**, so never turn the supply up to force a spark. Switch off, discharge and narrow the gap.
+- **Start at 0.3 mm** and open in 0.05 mm steps until it fires at about 2.0 kV. Shape and air decide the exact distance. If it does not fire at a supply setting of 3 kV, switch off, discharge and narrow the gap.
 
 ## Grounding
 

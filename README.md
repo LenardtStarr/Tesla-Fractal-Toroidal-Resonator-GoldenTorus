@@ -3,7 +3,7 @@
 > [!CAUTION]
 > **These files are for education and research documentation only.** This is not a product, a kit or a safety-approved design.
 >
-> - The supply delivers **up to 10 kV DC**. The ring is designed to stay **at or below 3 kV**. Either can kill or cause a fatal secondary accident.
+> - The adjustable supply (1–10 kV DC) is used **at 3 kV or less**. That can still kill or cause a fatal secondary accident.
 > - **Capacitors stay charged after switch-off.** The bleeder resistor sits across the feed only. Never assume that any of the 24 is empty.
 > - The spark gap emits **UV light**, **ozone and nitrogen oxides**, loud noise and strong **radio interference**.
 >
