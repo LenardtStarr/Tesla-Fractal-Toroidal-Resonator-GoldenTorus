@@ -1,9 +1,9 @@
 # Tesla Fractal Toroidal Resonator / TFTR-GoldenTorus
 
-> [!CAUTION]
-> **These files are for education and research documentation only.** This is not a product, a kit or a safety-approved design.
+> [Disclaimer]
+> **These files are for education and research documentation only.** 
 >
-> - The spark gap fires at **2.5–4 kV**, and the adjustable supply (1–10 kV DC) is set above that. This can kill or cause a fatal secondary accident.
+> - The spark gap fires at **2.5–4 kV**, and the adjustable supply (1–10 kV DC) is set above that. This can injure or cause a fatal secondary accident.
 > - **Capacitors stay charged after switch-off.** The bleeder resistor sits across the feed only. Never assume that any of the 24 is empty.
 > - The spark gap emits **UV light**, **ozone and nitrogen oxides**, loud noise and strong **radio interference**.
 >
