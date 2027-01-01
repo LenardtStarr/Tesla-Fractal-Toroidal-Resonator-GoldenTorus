@@ -1,6 +1,6 @@
 # The Golden Torus (TFTR): A φ-Locked, Impulse-Pumped Toroidal LMD Resonator
 
-Continuing Tesla’s legacy was and still is a pursuite many avid researchers and enthusiasts alike have tried to achieve.Many have felt thruout time that Tesla held the transformative knowledge that would usher in an age of abundance.Yet many got stuck in the “free energy “ oximoron.
+Continuing Tesla’s legacy was and still is a pursuite many avid researchers and enthusiasts alike have tried to achieve.Many have felt throughout time that Tesla held the transformative knowledge that would usher in an age of abundance.Yet many got stuck in the “free energy “ oximoron.
 
 Our argument is that to truly understand Tesla’s science and the ether properly we need to go back to the most ancient science of all : Geometry.Once we start looking at Tesla’s work , his devices , his lectures and patents thru geometric lenses all concepts become clearer – his language gets a proper translation.From this principle we have started to integrate , absorb and research the rich corpus of knowledge acumulated in the last 140 years.We built our understanding on a lineage of thinkers that in our opinion offer the keys to building a new kind of science.
 
