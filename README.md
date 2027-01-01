@@ -6,7 +6,7 @@ Our argument is that to truly understand Tesla’s science and the ether properl
 
 The Golden Torus (TFTR) is an open-hardware magneto-electrodynamic and plasma-vortex testbed engineered around discrete golden-ratio (φ ) fractal self-similarity, series-bifilar flat-spiral dipoles (U.S. Patent 512,340), and unidirectional nanosecond spark-gap impulse excitation.
 
-Rather than functioning as a conventional magnetic transformer, the 12-coil toroidal lattice implements a closed inverted longitudinal magneto-dielectric (LMD) transmission line (series polypropylene film capacitors, shunt self-capacitive bifilar spirals) operating in the 500–700 kHz quasi-static regime. Driven through an original biconical Φ -electrostatic launcher, the apparatus is designed to investigate the anapole configuration, non-radiating toroidal eigenmodes, curl-free vector-potential (Aφ) - coupling, parametric reactance pumping, and electro-acoustic synchronization under strict falsification criteria.
+Rather than functioning as a conventional magnetic transformer, the 12-coil toroidal lattice implements a closed inverted longitudinal magneto-dielectric (LMD) transmission line (series polypropylene film capacitors, shunt self-capacitive bifilar spirals) operating in the 500–700 kHz implosive quasi-static regime. Driven through an original biconical Φ -electrostatic launcher, the apparatus is designed to investigate the anapole configuration, non-radiating toroidal eigenmodes, curl-free vector-potential (Aφ) - coupling, Aharonov - Bohm effect, parametric reactance pumping, and electro-acoustic synchronization under strict falsification criteria.
 
 ## Key Architectural & Scientific Highlights
 
