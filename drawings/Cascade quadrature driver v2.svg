@@ -1,0 +1,517 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1130" viewBox="0 0 1600 1130" font-family="Segoe UI, Arial, sans-serif">
+<title>Cascade Quadrature Driver — animated schematic</title>
+<desc>Animated explanation of the TFTR Golden Torus dual-launcher quadrature drive: parallel charge, master firing, 469.5 ns trigger delay, slave firing, ring modes n=0 and n=1.</desc>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;} .mono{font-family:Consolas,"Courier New",monospace;}</style>
+<rect x="0.0" y="0.0" width="1600.0" height="1130.0" rx="0" fill="#ffffff" stroke="none" stroke-width="1" />
+<text x="24.0" y="32.0" font-size="21" fill="#0f172a" text-anchor="start" font-weight="700" >Cascade Quadrature Driver &amp; Toroidal Mode Synthesis — how the drive works</text>
+<text x="24.0" y="54.0" font-size="12.5" fill="#64748b" text-anchor="start" font-weight="400" >TFTR (Golden Torus) · two Wide-Kepler φ³ Φ-launchers · 90° in space + T/4 in time · Rev C ring: 12 coils, 24 × 220 pF rail caps, 24/24 active, no straps</text>
+<text x="1576.0" y="32.0" font-size="11" fill="#64748b" text-anchor="end" font-weight="400" >animated · one shot cycle = 8 s (time compressed)</text>
+<rect x="16.0" y="66.0" width="372.0" height="404.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1" />
+<text x="28.0" y="88.0" font-size="13" fill="#0f172a" text-anchor="start" font-weight="700" >① CHARGE — both launchers in parallel, 50–200 Hz</text>
+<rect x="28.0" y="112.0" width="112.0" height="100.0" rx="6" fill="#fff" stroke="#b45309" stroke-width="1.4" />
+<text x="84.0" y="134.0" font-size="12.5" fill="#b45309" text-anchor="middle" font-weight="700" >HVGD-10</text>
+<text x="84.0" y="149.0" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="400" >1–10 kV DC</text>
+<text x="84.0" y="163.0" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="400" >floating</text>
+<text x="84.0" y="180.0" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="400" >dial 4.02–5.55 kV</text>
+<text x="84.0" y="194.0" font-size="9.5" fill="#64748b" text-anchor="middle" font-weight="400" >(for a 4.0 kV gap)</text>
+<path d="M158.0,134.0 L160.6,141.0 L165.8,127.0 L171.0,141.0 L176.2,127.0 L181.4,141.0 L186.6,127.0 L191.8,141.0 L197.0,127.0 L202.2,141.0 L207.4,127.0 L210.0,134.0" fill="none" stroke="#b45309" stroke-width="1.5" />
+<path d="M218.0,134.0 L220.6,141.0 L225.8,127.0 L231.0,141.0 L236.2,127.0 L241.4,141.0 L246.6,127.0 L251.8,141.0 L257.0,127.0 L262.2,141.0 L267.4,127.0 L270.0,134.0" fill="none" stroke="#b45309" stroke-width="1.5" />
+<line x1="140.0" y1="134.0" x2="158.0" y2="134.0" stroke="#b45309" stroke-width="1.5" stroke-linecap="butt" />
+<line x1="270.0" y1="134.0" x2="344.0" y2="134.0" stroke="#b45309" stroke-width="1.5" stroke-linecap="butt" />
+<circle cx="350.0" cy="134.0" r="5.5" fill="#fff" stroke="#b45309" stroke-width="2" />
+<text x="216.0" y="121.0" font-size="9.6" fill="#b45309" text-anchor="middle" font-weight="700" >20 MΩ</text>
+<text x="186.0" y="151.0" font-size="9.0" fill="#64748b" text-anchor="middle" font-weight="400" >10 MΩ</text>
+<text x="246.0" y="151.0" font-size="9.0" fill="#64748b" text-anchor="middle" font-weight="400" >10 MΩ</text>
+<text x="350.0" y="123.0" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >4.0 kV</text>
+<text x="344.0" y="155.0" font-size="9.2" fill="#64748b" text-anchor="end" font-weight="400" >L1 store</text>
+<g opacity="0"><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.52;0.53;0.86;0.87;1" dur="8.0s" repeatCount="indefinite"/>
+<line x1="142" y1="134" x2="346" y2="134" stroke="#f59e0b" stroke-width="3.0" stroke-linecap="round" stroke-dasharray="2 16"><animate attributeName="stroke-dashoffset" from="0" to="-20" dur="0.8s" repeatCount="indefinite"/></line>
+</g>
+<path d="M158.0,188.0 L160.6,195.0 L165.8,181.0 L171.0,195.0 L176.2,181.0 L181.4,195.0 L186.6,181.0 L191.8,195.0 L197.0,181.0 L202.2,195.0 L207.4,181.0 L210.0,188.0" fill="none" stroke="#b45309" stroke-width="1.5" />
+<path d="M218.0,188.0 L220.6,195.0 L225.8,181.0 L231.0,195.0 L236.2,181.0 L241.4,195.0 L246.6,181.0 L251.8,195.0 L257.0,181.0 L262.2,195.0 L267.4,181.0 L270.0,188.0" fill="none" stroke="#b45309" stroke-width="1.5" />
+<line x1="140.0" y1="188.0" x2="158.0" y2="188.0" stroke="#b45309" stroke-width="1.5" stroke-linecap="butt" />
+<line x1="270.0" y1="188.0" x2="344.0" y2="188.0" stroke="#b45309" stroke-width="1.5" stroke-linecap="butt" />
+<circle cx="350.0" cy="188.0" r="5.5" fill="#fff" stroke="#b45309" stroke-width="2" />
+<text x="216.0" y="175.0" font-size="9.6" fill="#b45309" text-anchor="middle" font-weight="700" >20 MΩ</text>
+<text x="186.0" y="205.0" font-size="9.0" fill="#64748b" text-anchor="middle" font-weight="400" >10 MΩ</text>
+<text x="246.0" y="205.0" font-size="9.0" fill="#64748b" text-anchor="middle" font-weight="400" >10 MΩ</text>
+<text x="350.0" y="177.0" font-size="10.5" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >3.8 kV</text>
+<text x="344.0" y="209.0" font-size="9.2" fill="#64748b" text-anchor="end" font-weight="400" >L2 store</text>
+<g opacity="0"><animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.52;0.53;0.86;0.87;1" dur="8.0s" repeatCount="indefinite"/>
+<line x1="142" y1="188" x2="346" y2="188" stroke="#f59e0b" stroke-width="3.0" stroke-linecap="round" stroke-dasharray="2 16"><animate attributeName="stroke-dashoffset" from="0" to="-20" dur="0.8s" repeatCount="indefinite"/></line>
+</g>
+<text x="28.0" y="240.0" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="400" >Each launcher has its OWN 20 MΩ leg, in parallel:</text>
+<text x="28.0" y="257.0" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="400" >HVGD-10 → 2 × HVR_55KV15W (10 MΩ, 55 kV, 15 W) → store</text>
+<text x="28.0" y="274.0" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="400" >→ [primary gap] → cones → 0.618 mm iris → ring feed</text>
+<text x="28.0" y="297.0" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="400" >• the store sits AFTER the switch, in the discharge path:</text>
+<text x="28.0" y="313.5" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="400" >  no 196 pF : 3.36 pF divider → no premature trickle</text>
+<text x="28.0" y="330.0" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="400" >  fire at ~35 kHz during charging</text>
+<text x="28.0" y="346.5" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="400" >• 196 pF store → 50–200 Hz at dial 4.02–5.55 kV</text>
+<text x="28.0" y="363.0" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="400" >  (L1 gap 1.618 mm, L2 gap 1.75–1.80 mm → 3.8 kV)</text>
+<text x="28.0" y="379.5" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="400" >• bleeder 47–68 MΩ (55 kV, 15 W) across HVGD-10</text>
+<text x="28.0" y="396.0" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="400" >• stores sit at ~4.0 kV (L1) and 3.8 kV (L2) before</text>
+<text x="28.0" y="412.5" font-size="10.3" fill="#0f172a" text-anchor="start" font-weight="400" >  the master fires</text>
+<rect x="396.0" y="66.0" width="384.0" height="404.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1" />
+<text x="408.0" y="88.0" font-size="13" fill="#15803d" text-anchor="start" font-weight="700" >② LAUNCHER 1 — MASTER · fires at t = 0</text>
+<text x="408.0" y="104.0" font-size="10.3" fill="#64748b" text-anchor="start" font-weight="400" >Wide-Kepler φ³ biconical launcher (both units identical)</text>
+<line x1="406.0" y1="232.0" x2="452.0" y2="232.0" stroke="#0f172a" stroke-width="3" stroke-linecap="butt" />
+<polygon points="452,228 452,236 466,232" fill="#0f172a"/>
+<rect x="482.0" y="214.0" width="8.0" height="36.0" rx="0" fill="#475569" stroke="#334155" stroke-width="1" />
+<polygon points="490,232 604,172 604,292" fill="#fde3c8" stroke="#c2410c" stroke-width="1.5"/>
+<polygon points="615,172 615,292 730,232" fill="#fde3c8" stroke="#c2410c" stroke-width="1.5"/>
+<line x1="515.0" y1="219.1" x2="515.0" y2="244.9" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="540.0" y1="206.1" x2="540.0" y2="257.9" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="565.0" y1="193.2" x2="565.0" y2="270.8" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="585.0" y1="182.9" x2="585.0" y2="281.1" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="635.0" y1="182.9" x2="635.0" y2="281.1" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="660.0" y1="195.8" x2="660.0" y2="268.2" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="685.0" y1="208.7" x2="685.0" y2="255.3" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="710.0" y1="221.7" x2="710.0" y2="242.3" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="604.0" y1="172.0" x2="604.0" y2="292.0" stroke="#a16207" stroke-width="2.6" stroke-linecap="butt" />
+<line x1="615.0" y1="172.0" x2="615.0" y2="292.0" stroke="#a16207" stroke-width="2.6" stroke-linecap="butt" />
+<line x1="730.0" y1="232.0" x2="768.0" y2="232.0" stroke="#15803d" stroke-width="2.4" stroke-linecap="butt" />
+<polygon points="768,227 778,232 768,237" fill="#15803d"/>
+<text x="548.0" y="166.0" font-size="10.2" fill="#64748b" text-anchor="middle" font-weight="400" >Cone 1</text>
+<text x="672.0" y="166.0" font-size="10.2" fill="#64748b" text-anchor="middle" font-weight="400" >Cone 2</text>
+<text x="406.0" y="214.0" font-size="9.2" fill="#64748b" text-anchor="start" font-weight="400" >− sharpened W needle (cathode)</text>
+<text x="486.0" y="204.0" font-size="8.8" fill="#64748b" text-anchor="middle" font-weight="400" >W anode</text>
+<line x1="466.0" y1="252.0" x2="466.0" y2="266.0" stroke="#64748b" stroke-width="1" stroke-linecap="butt" />
+<line x1="482.0" y1="252.0" x2="482.0" y2="266.0" stroke="#64748b" stroke-width="1" stroke-linecap="butt" />
+<line x1="466.0" y1="259.0" x2="482.0" y2="259.0" stroke="#64748b" stroke-width="1" stroke-linecap="butt" />
+<text x="474.0" y="280.0" font-size="9.0" fill="#64748b" text-anchor="middle" font-weight="400" >primary gap 1.618 mm</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.5240;0.5280;0.5570;1" dur="8.0s" repeatCount="indefinite"/>
+<line x1="478.7" y1="233.7" x2="491.8" y2="238.5" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="476.1" y1="236.5" x2="482.0" y2="249.2" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="472.3" y1="236.7" x2="467.5" y2="249.8" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="469.5" y1="234.1" x2="456.8" y2="240.0" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="469.3" y1="230.3" x2="456.2" y2="225.5" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="471.9" y1="227.5" x2="466.0" y2="214.8" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="475.7" y1="227.3" x2="480.5" y2="214.2" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="478.5" y1="229.9" x2="491.2" y2="224.0" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<circle cx="474.0" cy="232.0" r="4.2" fill="#fff7d6" stroke="#f59e0b" stroke-width="1.5" />
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.5280;0.5320;0.5570;1" dur="8.0s" repeatCount="indefinite"/>
+<line x1="614.5" y1="232.0" x2="631.5" y2="232.0" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="613.5" y1="234.9" x2="627.3" y2="244.9" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="611.0" y1="236.8" x2="616.3" y2="252.9" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="608.0" y1="236.8" x2="602.7" y2="252.9" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="605.5" y1="234.9" x2="591.7" y2="244.9" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="604.5" y1="232.0" x2="587.5" y2="232.0" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="605.5" y1="229.1" x2="591.7" y2="219.1" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="608.0" y1="227.2" x2="602.7" y2="211.1" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="611.0" y1="227.2" x2="616.3" y2="211.1" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="613.5" y1="229.1" x2="627.3" y2="219.1" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<circle cx="609.5" cy="232.0" r="4.0" fill="#fff7d6" stroke="#a16207" stroke-width="1.4" />
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.5290;0.5330;0.5660;1" dur="8.0s" repeatCount="indefinite"/>
+<circle r="4.6" fill="#15803d"><animate attributeName="cx" values="610;610;768;768" keyTimes="0;0.5290;0.5660;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="cy" values="232;232;232;232" keyTimes="0;0.5290;0.5660;1" dur="8.0s" repeatCount="indefinite"/></circle></g>
+<text x="610.0" y="316.0" font-size="10" fill="#a16207" text-anchor="middle" font-weight="400" >iris 0.618 mm → clamp 1.9–2.2 kV</text>
+<text x="650.0" y="356.0" font-size="10" fill="#15803d" text-anchor="middle" font-weight="400" >out → twisted pair (Z₀ 87.7 Ω) → A1 → B4</text>
+<text x="408.0" y="392.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" class="mono" >Z₀ = (3η₀/2π)·ln φ = 86.56 Ω · τ = 77.6 ps · L_pair 6.71 nH</text>
+<text x="408.0" y="408.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >Ø42.36 base · 3.20 apex · θ_K 51.83° · 18 t of 1.30 mm Cu</text>
+<text x="408.0" y="424.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >seam-brazed along the slant · iris L ≈ 6 pH (C_iris 3.36 pF)</text>
+<text x="408.0" y="440.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >pair line + iris self-resonance 1.06 GHz · edge ≈ 1 ns (Clock 1)</text>
+<text x="408.0" y="456.0" font-size="10.0" fill="#64748b" text-anchor="start" font-weight="400" >fires at 3.8–4.5 kV across its 1.618 mm needle gap</text>
+<path d="M768,232 L780,232 L780,164 L796,164" fill="none" stroke="#15803d" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="700.0" y="148.0" font-size="9.5" fill="#15803d" text-anchor="middle" font-weight="700" >tap</text>
+<rect x="788.0" y="66.0" width="396.0" height="404.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1" />
+<text x="800.0" y="88.0" font-size="12.6" fill="#0f172a" text-anchor="start" font-weight="700" >③ TRIGGER TAP · 469.5 ns DELAY · 1:50 STEP-UP</text>
+<rect x="794.0" y="140.0" width="88.0" height="58.0" rx="5" fill="#fff" stroke="#15803d" stroke-width="1.3" />
+<rect x="890.0" y="140.0" width="154.0" height="58.0" rx="5" fill="#fff" stroke="#0f172a" stroke-width="1.3" />
+<rect x="1052.0" y="140.0" width="112.0" height="58.0" rx="5" fill="#fff" stroke="#6d28d9" stroke-width="1.3" />
+<text x="838.0" y="157.0" font-size="9.8" fill="#0f172a" text-anchor="middle" font-weight="600" >10 pF : 1000 pF</text>
+<text x="838.0" y="172.0" font-size="9.4" fill="#64748b" text-anchor="middle" font-weight="400" >tap · 20 nC</text>
+<text x="838.0" y="187.0" font-size="9.4" fill="#64748b" text-anchor="middle" font-weight="400" >0.4 µJ (≈ 20 V)</text>
+<text x="967.0" y="157.0" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="600" >469.5 ns = T/4</text>
+<text x="967.0" y="172.0" font-size="9.4" fill="#64748b" text-anchor="middle" font-weight="400" >50 Ω • 92.9 m RG-58</text>
+<text x="967.0" y="187.0" font-size="9.4" fill="#64748b" text-anchor="middle" font-weight="400" >at 0.66 c — or LC box</text>
+<text x="1108.0" y="157.0" font-size="10.4" fill="#6d28d9" text-anchor="middle" font-weight="700" >1 : 50</text>
+<text x="1108.0" y="172.0" font-size="9.4" fill="#64748b" text-anchor="middle" font-weight="400" >ferrite xfmr</text>
+<text x="1108.0" y="187.0" font-size="9.4" fill="#64748b" text-anchor="middle" font-weight="400" >→ 1.0–1.5 kV</text>
+<line x1="882.0" y1="169.0" x2="890.0" y2="169.0" stroke="#0f172a" stroke-width="1.4" stroke-linecap="butt" />
+<line x1="1044.0" y1="169.0" x2="1052.0" y2="169.0" stroke="#0f172a" stroke-width="1.4" stroke-linecap="butt" />
+<polygon points="1178,169 1168,164 1168,174" fill="#6d28d9"/>
+<line x1="1164.0" y1="169.0" x2="1170.0" y2="169.0" stroke="#6d28d9" stroke-width="2" stroke-linecap="butt" />
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.5290;0.5330;0.6438;1" dur="8.0s" repeatCount="indefinite"/>
+<circle r="4.4" fill="#6d28d9"><animate attributeName="cx" values="800;800;1170;1170" keyTimes="0;0.5290;0.6438;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="cy" values="169;169;169;169" keyTimes="0;0.5290;0.6438;1" dur="8.0s" repeatCount="indefinite"/></circle></g>
+<text x="1000.0" y="220.0" font-size="9.8" fill="#64748b" text-anchor="middle" font-weight="400" >trigger pin 0.5 mm from L2 cathode → ionizes the gap</text>
+<circle cx="866.0" cy="300.0" r="46.0" fill="none" stroke="#94a3b8" stroke-width="1.4" />
+<circle cx="912.0" cy="300.0" r="5.0" fill="#15803d" stroke="#fff" stroke-width="1.5" />
+<circle cx="866.0" cy="254.0" r="5.0" fill="#6d28d9" stroke="#fff" stroke-width="1.5" />
+<line x1="866.0" y1="300.0" x2="912.0" y2="300.0" stroke="#15803d" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 2" />
+<line x1="866.0" y1="300.0" x2="866.0" y2="254.0" stroke="#6d28d9" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 2" />
+<path d="M903,299 A45,45 0 0 0 867,263" fill="none" stroke="#a16207" stroke-width="2.0" />
+<path d="M860,264 L867,256 L875,264" fill="none" stroke="#a16207" stroke-width="2.0" />
+<text x="892.0" y="274.0" font-size="10.5" fill="#a16207" text-anchor="start" font-weight="700" >90°</text>
+<text x="830.0" y="336.0" font-size="9.6" fill="#15803d" text-anchor="start" font-weight="600" >L1 @ t = 0</text>
+<text x="874.0" y="246.0" font-size="9.6" fill="#6d28d9" text-anchor="start" font-weight="600" >L2 @ T/4</text>
+<text x="930.0" y="262.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" class="mono" >T = 1/(532.5 kHz) = 1877.9 ns</text>
+<text x="930.0" y="278.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" class="mono" >T/4 = 469.5 ns</text>
+<text x="930.0" y="294.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >Launcher 2 fires 90° (in time) after Launcher 1:</text>
+<text x="930.0" y="310.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >the degenerate n = ±1 doublet is driven in</text>
+<text x="930.0" y="326.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >quadrature → one handedness only (circular).</text>
+<text x="930.0" y="342.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >Swap the trigger cable → rotation reverses.</text>
+<text x="800.0" y="388.0" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="400" >Master–slave chain: L1 → tap → delay → 1:50 → pin</text>
+<text x="800.0" y="404.0" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="400" >L2 waits at 3.8 kV, 5–10 % below its own self-breakdown</text>
+<text x="800.0" y="420.0" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="400" >(gap 1.75–1.80 mm); the trigger spark ionizes the gap</text>
+<text x="800.0" y="436.0" font-size="10.2" fill="#64748b" text-anchor="start" font-weight="400" >→ L2 fires within &lt; 10 ns of the T/4 target.</text>
+<rect x="1192.0" y="66.0" width="392.0" height="404.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1" />
+<text x="1204.0" y="88.0" font-size="12.6" fill="#6d28d9" text-anchor="start" font-weight="700" >④ LAUNCHER 2 — SLAVE · fires at t = 469.5 ns</text>
+<text x="1204.0" y="104.0" font-size="10.3" fill="#64748b" text-anchor="start" font-weight="400" >identical cones; wider gap, waiting 5–10 % below breakdown</text>
+<line x1="1202.0" y1="232.0" x2="1248.0" y2="232.0" stroke="#0f172a" stroke-width="3" stroke-linecap="butt" />
+<polygon points="1248,228 1248,236 1262,232" fill="#0f172a"/>
+<rect x="1278.0" y="214.0" width="8.0" height="36.0" rx="0" fill="#475569" stroke="#334155" stroke-width="1" />
+<polygon points="1286,232 1400,172 1400,292" fill="#fde3c8" stroke="#c2410c" stroke-width="1.5"/>
+<polygon points="1411,172 1411,292 1526,232" fill="#fde3c8" stroke="#c2410c" stroke-width="1.5"/>
+<line x1="1311.0" y1="219.1" x2="1311.0" y2="244.9" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="1336.0" y1="206.1" x2="1336.0" y2="257.9" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="1361.0" y1="193.2" x2="1361.0" y2="270.8" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="1381.0" y1="182.9" x2="1381.0" y2="281.1" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="1431.0" y1="182.9" x2="1431.0" y2="281.1" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="1456.0" y1="195.8" x2="1456.0" y2="268.2" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="1481.0" y1="208.7" x2="1481.0" y2="255.3" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="1506.0" y1="221.7" x2="1506.0" y2="242.3" stroke="#c2410c" stroke-width="0.8" stroke-linecap="butt" opacity="0.35" />
+<line x1="1400.0" y1="172.0" x2="1400.0" y2="292.0" stroke="#a16207" stroke-width="2.6" stroke-linecap="butt" />
+<line x1="1411.0" y1="172.0" x2="1411.0" y2="292.0" stroke="#a16207" stroke-width="2.6" stroke-linecap="butt" />
+<line x1="1526.0" y1="232.0" x2="1564.0" y2="232.0" stroke="#6d28d9" stroke-width="2.4" stroke-linecap="butt" />
+<polygon points="1564,227 1574,232 1564,237" fill="#6d28d9"/>
+<text x="1344.0" y="166.0" font-size="10.2" fill="#64748b" text-anchor="middle" font-weight="400" >Cone 1</text>
+<text x="1468.0" y="166.0" font-size="10.2" fill="#64748b" text-anchor="middle" font-weight="400" >Cone 2</text>
+<text x="1202.0" y="214.0" font-size="9.2" fill="#64748b" text-anchor="start" font-weight="400" >− sharpened W needle (cathode)</text>
+<text x="1282.0" y="204.0" font-size="8.8" fill="#64748b" text-anchor="middle" font-weight="400" >W anode</text>
+<line x1="1262.0" y1="252.0" x2="1262.0" y2="266.0" stroke="#64748b" stroke-width="1" stroke-linecap="butt" />
+<line x1="1278.0" y1="252.0" x2="1278.0" y2="266.0" stroke="#64748b" stroke-width="1" stroke-linecap="butt" />
+<line x1="1262.0" y1="259.0" x2="1278.0" y2="259.0" stroke="#64748b" stroke-width="1" stroke-linecap="butt" />
+<text x="1270.0" y="280.0" font-size="9.0" fill="#64748b" text-anchor="middle" font-weight="400" >gap 1.75–1.80 mm</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.6428;0.6468;0.6738;1" dur="8.0s" repeatCount="indefinite"/>
+<line x1="1274.7" y1="233.7" x2="1287.8" y2="238.5" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="1272.1" y1="236.5" x2="1278.0" y2="249.2" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="1268.3" y1="236.7" x2="1263.5" y2="249.8" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="1265.5" y1="234.1" x2="1252.8" y2="240.0" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="1265.3" y1="230.3" x2="1252.2" y2="225.5" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="1267.9" y1="227.5" x2="1262.0" y2="214.8" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="1271.7" y1="227.3" x2="1276.5" y2="214.2" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<line x1="1274.5" y1="229.9" x2="1287.2" y2="224.0" stroke="#f59e0b" stroke-width="2" stroke-linecap="butt" />
+<circle cx="1270.0" cy="232.0" r="4.2" fill="#fff7d6" stroke="#f59e0b" stroke-width="1.5" />
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.6470;0.6510;0.6740;1" dur="8.0s" repeatCount="indefinite"/>
+<line x1="1410.5" y1="232.0" x2="1427.5" y2="232.0" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1409.5" y1="234.9" x2="1423.3" y2="244.9" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1407.0" y1="236.8" x2="1412.3" y2="252.9" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1404.0" y1="236.8" x2="1398.7" y2="252.9" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1401.5" y1="234.9" x2="1387.7" y2="244.9" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1400.5" y1="232.0" x2="1383.5" y2="232.0" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1401.5" y1="229.1" x2="1387.7" y2="219.1" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1404.0" y1="227.2" x2="1398.7" y2="211.1" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1407.0" y1="227.2" x2="1412.3" y2="211.1" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1409.5" y1="229.1" x2="1423.3" y2="219.1" stroke="#a16207" stroke-width="1.8" stroke-linecap="butt" />
+<circle cx="1405.5" cy="232.0" r="4.0" fill="#fff7d6" stroke="#a16207" stroke-width="1.4" />
+</g>
+<line x1="1236.0" y1="290.0" x2="1236.0" y2="246.0" stroke="#475569" stroke-width="2.4" stroke-linecap="butt" />
+<circle cx="1236.0" cy="245.0" r="3.0" fill="#475569" stroke="none" stroke-width="1" />
+<text x="1210.0" y="306.0" font-size="9.2" fill="#64748b" text-anchor="start" font-weight="400" >trigger pin</text>
+<text x="1210.0" y="318.0" font-size="9.2" fill="#64748b" text-anchor="start" font-weight="400" >(0.5 mm gap)</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.6418;0.6458;0.6618;1" dur="8.0s" repeatCount="indefinite"/>
+<line x1="1239.7" y1="241.6" x2="1249.8" y2="245.8" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1237.5" y1="243.7" x2="1241.6" y2="253.9" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1234.4" y1="243.7" x2="1230.2" y2="253.8" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1232.3" y1="241.5" x2="1222.1" y2="245.6" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1232.3" y1="238.4" x2="1222.2" y2="234.2" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1234.5" y1="236.3" x2="1230.4" y2="226.1" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1237.6" y1="236.3" x2="1241.8" y2="226.2" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="butt" />
+<line x1="1239.7" y1="238.5" x2="1249.9" y2="234.4" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="butt" />
+<circle cx="1236.0" cy="240.0" r="3.4" fill="#fff7d6" stroke="#f59e0b" stroke-width="1.4" />
+</g>
+<text x="1446.0" y="356.0" font-size="10" fill="#6d28d9" text-anchor="middle" font-weight="400" >out → twisted pair → A4 → B7</text>
+<text x="1204.0" y="392.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" class="mono" >same cones: Z₀ 86.56 Ω · τ 77.6 ps · L_pair 6.71 nH</text>
+<text x="1204.0" y="408.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >Ø42.36 base · 3.20 apex · θ_K 51.83° · 18 t of 1.30 mm Cu</text>
+<text x="1204.0" y="424.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >gap 1.75–1.80 mm: sits at 3.8 kV, 5–10 % below breakdown</text>
+<text x="1204.0" y="440.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >trigger pin 0.5 mm from cathode: 1.0–1.5 kV pulse</text>
+<text x="1204.0" y="456.0" font-size="10.0" fill="#64748b" text-anchor="start" font-weight="400" >fires the gap, then the same 0.618 mm iris clamp</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.6480;0.6520;0.6860;1" dur="8.0s" repeatCount="indefinite"/>
+<circle r="4.6" fill="#6d28d9"><animate attributeName="cx" values="1406;1406;1564;1564" keyTimes="0;0.6480;0.6860;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="cy" values="232;232;232;232" keyTimes="0;0.6480;0.6860;1" dur="8.0s" repeatCount="indefinite"/></circle></g>
+<path d="M350,188 L360,188 L360,475 L1200,475 L1200,232 L1202,232" fill="none" stroke="#b45309" stroke-width="1.7" stroke-dasharray="6 4"/>
+<polygon points="1202,232 1192,227 1192,237" fill="#b45309"/>
+<text x="780.0" y="479.0" font-size="8.3" fill="#b45309" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >20 MΩ DC leg → Launcher 2 primary gap (④)</text>
+<circle cx="350.0" cy="188.0" r="5.5" fill="#fff" stroke="#b45309" stroke-width="2" />
+<rect x="16.0" y="480.0" width="764.0" height="520.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1" />
+<text x="28.0" y="502.0" font-size="12.8" fill="#0f172a" text-anchor="start" font-weight="700" >⑤ THE 12-COIL RING — top view · two 90° single-lug diagonals, 24/24 rail caps active</text>
+<rect x="792.0" y="480.0" width="792.0" height="520.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1" />
+<text x="804.0" y="502.0" font-size="12.8" fill="#0f172a" text-anchor="start" font-weight="700" >⑥ WHAT THE RING DOES WITH IT — the two modes and the bore</text>
+<circle cx="380.0" cy="762.0" r="40.4" fill="#eef4ff" stroke="#3b82f6" stroke-width="1.2" />
+<text x="380.0" y="760.0" font-size="8.8" fill="#64748b" text-anchor="middle" font-weight="400" >bore</text>
+<text x="380.0" y="772.0" font-size="8.8" fill="#64748b" text-anchor="middle" font-weight="400" >Ø179.44</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(-90 380 762)"/>
+<line x1="380.0" y1="592.0" x2="380.0" y2="586.0" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="380.0" y1="592.0" x2="380.0" y2="572.0" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="380.0" y="607.4" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >1</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(-60 380 762)"/>
+<line x1="465.0" y1="614.8" x2="468.0" y2="609.6" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="465.0" y1="614.8" x2="475.0" y2="597.5" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="459.0" y="628.6" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >2</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(-30 380 762)"/>
+<line x1="527.2" y1="677.0" x2="532.4" y2="674.0" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="527.2" y1="677.0" x2="544.5" y2="667.0" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="516.8" y="686.4" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >3</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(0 380 762)"/>
+<line x1="550.0" y1="762.0" x2="556.0" y2="762.0" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="550.0" y1="762.0" x2="570.0" y2="762.0" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="538.0" y="765.4" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >4</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(30 380 762)"/>
+<line x1="527.2" y1="847.0" x2="532.4" y2="850.0" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="527.2" y1="847.0" x2="544.5" y2="857.0" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="516.8" y="844.4" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >5</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(60 380 762)"/>
+<line x1="465.0" y1="909.2" x2="468.0" y2="914.4" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="465.0" y1="909.2" x2="475.0" y2="926.5" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="459.0" y="902.2" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >6</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(90 380 762)"/>
+<line x1="380.0" y1="932.0" x2="380.0" y2="938.0" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="380.0" y1="932.0" x2="380.0" y2="952.0" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="380.0" y="923.4" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >7</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(120 380 762)"/>
+<line x1="295.0" y1="909.2" x2="292.0" y2="914.4" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="295.0" y1="909.2" x2="285.0" y2="926.5" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="301.0" y="902.2" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >8</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(150 380 762)"/>
+<line x1="232.8" y1="847.0" x2="227.6" y2="850.0" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="232.8" y1="847.0" x2="215.5" y2="857.0" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="243.2" y="844.4" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >9</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(180 380 762)"/>
+<line x1="210.0" y1="762.0" x2="204.0" y2="762.0" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="210.0" y1="762.0" x2="190.0" y2="762.0" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="222.0" y="765.4" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >10</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(210 380 762)"/>
+<line x1="232.8" y1="677.0" x2="227.6" y2="674.0" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="232.8" y1="677.0" x2="215.5" y2="667.0" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="243.2" y="686.4" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >11</text>
+<rect x="426.0" y="757.5" width="124.0" height="9" fill="#dbe4ee" stroke="#64748b" stroke-width="0.9" transform="rotate(240 380 762)"/>
+<line x1="295.0" y1="614.8" x2="292.0" y2="609.6" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="butt" />
+<line x1="295.0" y1="614.8" x2="285.0" y2="597.5" stroke="#c2410c" stroke-width="1.6" stroke-linecap="butt" />
+<text x="301.0" y="628.6" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >12</text>
+<circle cx="380.0" cy="762.0" r="176.0" fill="none" stroke="#1d4ed8" stroke-width="2.6" />
+<circle cx="380.0" cy="762.0" r="190.0" fill="none" stroke="#c2410c" stroke-width="2.6" />
+<line x1="419.8" y1="590.4" x2="431.3" y2="593.5" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="422.0" y1="596.4" x2="424.7" y2="586.4" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="426.4" y1="597.6" x2="429.1" y2="587.6" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="500.2" y1="633.3" x2="508.7" y2="641.8" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="499.1" y1="639.6" x2="506.5" y2="632.2" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="502.4" y1="642.9" x2="509.8" y2="635.5" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="548.5" y1="710.7" x2="551.6" y2="722.2" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="544.4" y1="715.6" x2="554.4" y2="712.9" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="545.6" y1="720.0" x2="555.6" y2="717.3" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="551.6" y1="801.8" x2="548.5" y2="813.3" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="545.6" y1="804.0" x2="555.6" y2="806.7" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="544.4" y1="808.4" x2="554.4" y2="811.1" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="508.7" y1="882.2" x2="500.2" y2="890.7" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="502.4" y1="881.1" x2="509.8" y2="888.5" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="499.1" y1="884.4" x2="506.5" y2="891.8" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="431.3" y1="930.5" x2="419.8" y2="933.6" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="426.4" y1="926.4" x2="429.1" y2="936.4" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="422.0" y1="927.6" x2="424.7" y2="937.6" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="340.2" y1="933.6" x2="328.7" y2="930.5" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="338.0" y1="927.6" x2="335.3" y2="937.6" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="333.6" y1="926.4" x2="330.9" y2="936.4" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="259.8" y1="890.7" x2="251.3" y2="882.2" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="260.9" y1="884.4" x2="253.5" y2="891.8" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="257.6" y1="881.1" x2="250.2" y2="888.5" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="211.5" y1="813.3" x2="208.4" y2="801.8" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="215.6" y1="808.4" x2="205.6" y2="811.1" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="214.4" y1="804.0" x2="204.4" y2="806.7" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="208.4" y1="722.2" x2="211.5" y2="710.7" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="214.4" y1="720.0" x2="204.4" y2="717.3" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="215.6" y1="715.6" x2="205.6" y2="712.9" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="251.3" y1="641.8" x2="259.8" y2="633.3" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="257.6" y1="642.9" x2="250.2" y2="635.5" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="260.9" y1="639.6" x2="253.5" y2="632.2" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="328.7" y1="593.5" x2="340.2" y2="590.4" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="333.6" y1="597.6" x2="330.9" y2="587.6" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="338.0" y1="596.4" x2="335.3" y2="586.4" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="423.4" y1="576.9" x2="435.0" y2="580.0" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="425.6" y1="582.9" x2="428.3" y2="572.9" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="430.1" y1="584.1" x2="432.7" y2="574.0" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="510.1" y1="623.4" x2="518.6" y2="631.9" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="509.0" y1="629.7" x2="516.4" y2="622.3" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="512.3" y1="633.0" x2="519.7" y2="625.6" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="562.0" y1="707.0" x2="565.1" y2="718.6" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="557.9" y1="711.9" x2="568.0" y2="709.3" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="559.1" y1="716.4" x2="569.1" y2="713.7" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="565.1" y1="805.4" x2="562.0" y2="817.0" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="559.1" y1="807.6" x2="569.1" y2="810.3" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="557.9" y1="812.1" x2="568.0" y2="814.7" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="518.6" y1="892.1" x2="510.1" y2="900.6" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="512.3" y1="891.0" x2="519.7" y2="898.4" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="509.0" y1="894.3" x2="516.4" y2="901.7" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="435.0" y1="944.0" x2="423.4" y2="947.1" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="430.1" y1="939.9" x2="432.7" y2="950.0" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="425.6" y1="941.1" x2="428.3" y2="951.1" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="336.6" y1="947.1" x2="325.0" y2="944.0" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="334.4" y1="941.1" x2="331.7" y2="951.1" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="329.9" y1="939.9" x2="327.3" y2="950.0" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="249.9" y1="900.6" x2="241.4" y2="892.1" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="251.0" y1="894.3" x2="243.6" y2="901.7" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="247.7" y1="891.0" x2="240.3" y2="898.4" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="198.0" y1="817.0" x2="194.9" y2="805.4" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="202.1" y1="812.1" x2="192.0" y2="814.7" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="200.9" y1="807.6" x2="190.9" y2="810.3" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="194.9" y1="718.6" x2="198.0" y2="707.0" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="200.9" y1="716.4" x2="190.9" y2="713.7" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="202.1" y1="711.9" x2="192.0" y2="709.3" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="241.4" y1="631.9" x2="249.9" y2="623.4" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="247.7" y1="633.0" x2="240.3" y2="625.6" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="251.0" y1="629.7" x2="243.6" y2="622.3" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="325.0" y1="580.0" x2="336.6" y2="576.9" stroke="#ffffff" stroke-width="5.5" stroke-linecap="butt" />
+<line x1="329.9" y1="584.1" x2="327.3" y2="574.0" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="334.4" y1="582.9" x2="331.7" y2="572.9" stroke="#c2410c" stroke-width="2.2" stroke-linecap="butt" />
+<line x1="380.0" y1="586.0" x2="570.0" y2="762.0" stroke="#15803d" stroke-width="2.8" stroke-linecap="butt" />
+<line x1="556.0" y1="762.0" x2="380.0" y2="952.0" stroke="#6d28d9" stroke-width="2.8" stroke-linecap="butt" />
+<circle cx="380.0" cy="586.0" r="4.8" fill="#15803d" stroke="#fff" stroke-width="1.6" />
+<circle cx="570.0" cy="762.0" r="4.8" fill="#15803d" stroke="#fff" stroke-width="1.6" />
+<circle cx="556.0" cy="762.0" r="4.8" fill="#6d28d9" stroke="#fff" stroke-width="1.6" />
+<circle cx="380.0" cy="952.0" r="4.8" fill="#6d28d9" stroke="#fff" stroke-width="1.6" />
+<text x="368.0" y="600.0" font-size="10" fill="#15803d" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >A1</text>
+<text x="580.0" y="754.0" font-size="10" fill="#15803d" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >B4</text>
+<text x="543.0" y="779.0" font-size="10" fill="#6d28d9" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >A4</text>
+<text x="392.0" y="956.0" font-size="10" fill="#6d28d9" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >B7</text>
+<text x="554.0" y="750.0" font-size="8.2" fill="#1d4ed8" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >ring A</text>
+<text x="574.0" y="786.0" font-size="8.2" fill="#c2410c" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" >ring B</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.5270;0.5310;0.5660;1" dur="8.0s" repeatCount="indefinite"/>
+<circle r="5" fill="#15803d"><animate attributeName="cx" values="380.0;380.0;570.0;570.0" keyTimes="0;0.5270;0.5660;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="cy" values="586.0;586.0;762.0;762.0" keyTimes="0;0.5270;0.5660;1" dur="8.0s" repeatCount="indefinite"/></circle></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.6500;0.6540;0.6860;1" dur="8.0s" repeatCount="indefinite"/>
+<circle r="5" fill="#6d28d9"><animate attributeName="cx" values="556.0;556.0;380.0;380.0" keyTimes="0;0.6500;0.6860;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="cy" values="762.0;762.0;952.0;952.0" keyTimes="0;0.6500;0.6860;1" dur="8.0s" repeatCount="indefinite"/></circle></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.5640;0.5680;0.6060;1" dur="8.0s" repeatCount="indefinite"/>
+<circle cx="570.0" cy="762.0" r="4" fill="none" stroke="#15803d" stroke-width="2"><animate attributeName="r" values="5;5;44;44" keyTimes="0;0.5660;0.6060;1" dur="8.0s" repeatCount="indefinite"/></circle></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.6840;0.6880;0.7260;1" dur="8.0s" repeatCount="indefinite"/>
+<circle cx="380.0" cy="952.0" r="4" fill="none" stroke="#6d28d9" stroke-width="2"><animate attributeName="r" values="5;5;44;44" keyTimes="0;0.6860;0.7260;1" dur="8.0s" repeatCount="indefinite"/></circle></g>
+<text x="24.0" y="600.0" font-size="9.4" fill="#64748b" text-anchor="start" font-weight="400" >coils seen edge-on</text>
+<text x="24.0" y="615.0" font-size="9.4" fill="#64748b" text-anchor="start" font-weight="400" >(meridian planes)</text>
+<text x="24.0" y="630.0" font-size="9.4" fill="#64748b" text-anchor="start" font-weight="400" >rails run as parallel</text>
+<text x="24.0" y="645.0" font-size="9.4" fill="#64748b" text-anchor="start" font-weight="400" >buses just outside</text>
+<text x="24.0" y="660.0" font-size="9.4" fill="#64748b" text-anchor="start" font-weight="400" >the Ø760.13 (φ⁹) rim</text>
+<text x="24.0" y="972.0" font-size="9.2" fill="#64748b" text-anchor="start" font-weight="400" >Ø760.13 rim (φ⁹) · bore Ø179.44 (φ⁶) · 0.45 px/mm</text>
+<text x="586.0" y="590.0" font-size="9.8" fill="#15803d" text-anchor="start" font-weight="700" >feed 1 — green: A1 → B4</text>
+<text x="586.0" y="609.0" font-size="9.8" fill="#6d28d9" text-anchor="start" font-weight="700" >feed 2 — purple: A4 → B7</text>
+<text x="586.0" y="628.0" font-size="9.8" fill="#1d4ed8" text-anchor="start" font-weight="400" >ring A (blue): inner, 12 caps</text>
+<text x="586.0" y="647.0" font-size="9.8" fill="#c2410c" text-anchor="start" font-weight="400" >ring B (orange): outer, 12 caps</text>
+<text x="586.0" y="666.0" font-size="9.8" fill="#0f172a" text-anchor="start" font-weight="400" >24 × 220 pF, no straps → C₁₂ intact</text>
+<text x="586.0" y="685.0" font-size="9.8" fill="#64748b" text-anchor="start" font-weight="400" >spokes 1…12 clockwise from top</text>
+<text x="586.0" y="704.0" font-size="9.8" fill="#64748b" text-anchor="start" font-weight="400" >feed: twisted pair 5–8 cm · 87.7 Ω</text>
+<text x="586.0" y="723.0" font-size="9.8" fill="#64748b" text-anchor="start" font-weight="400" >sparks enter only at the 4 lugs</text>
+<rect x="800.0" y="512.0" width="388.0" height="260.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1" />
+<text x="812.0" y="532.0" font-size="12.2" fill="#0f766e" text-anchor="start" font-weight="700" >n = 0 — BIC · 591.3 kHz · 41.0 %</text>
+<text x="812.0" y="547.0" font-size="9.8" fill="#64748b" text-anchor="start" font-weight="400" >symmetry-protected, non-radiating</text>
+<circle cx="884.0" cy="648.0" r="15.0" fill="#eef4ff" stroke="#3b82f6" stroke-width="1" />
+<g opacity="1"><animate attributeName="opacity" values="0.30;1;0.30" keyTimes="0;0.5;1" dur="0.9s" repeatCount="indefinite"/>
+<line x1="884.0" y1="631.0" x2="884.0" y2="592.0" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+<line x1="892.5" y1="633.3" x2="912.0" y2="599.5" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+<line x1="898.7" y1="639.5" x2="932.5" y2="620.0" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+<line x1="901.0" y1="648.0" x2="940.0" y2="648.0" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+<line x1="898.7" y1="656.5" x2="932.5" y2="676.0" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+<line x1="892.5" y1="662.7" x2="912.0" y2="696.5" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+<line x1="884.0" y1="665.0" x2="884.0" y2="704.0" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+<line x1="875.5" y1="662.7" x2="856.0" y2="696.5" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+<line x1="869.3" y1="656.5" x2="835.5" y2="676.0" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+<line x1="867.0" y1="648.0" x2="828.0" y2="648.0" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+<line x1="869.3" y1="639.5" x2="835.5" y2="620.0" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+<line x1="875.5" y1="633.3" x2="856.0" y2="599.5" stroke="#0f766e" stroke-width="2.4" stroke-linecap="butt" />
+</g>
+<g><animateTransform attributeName="transform" type="rotate" from="0 884 648" to="360 884 648" dur="7s" repeatCount="indefinite"/>
+<circle cx="884.0" cy="648.0" r="30.0" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="4 5"/>
+<polygon points="912.2,637.7 919.6,643.5 910.2,647.0" fill="#0f766e"/>
+<polygon points="861.0,628.7 862.3,619.4 870.0,625.8" fill="#0f766e"/>
+<polygon points="878.8,677.5 870.0,681.1 871.8,671.2" fill="#0f766e"/>
+</g>
+<text x="884.0" y="730.0" font-size="9.6" fill="#0f766e" text-anchor="middle" font-weight="600" >A_φ circulates in the bore</text>
+<text x="952.0" y="560.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >all 12 coils in phase → rail caps</text>
+<text x="952.0" y="579.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >see 0 V (Δφ = 0) → energy stored</text>
+<text x="952.0" y="598.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >in the annulus only</text>
+<text x="952.0" y="617.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >B ≡ 0 in the bore (exact, all modes)</text>
+<text x="952.0" y="636.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >the curl-free A_φ remains:</text>
+<text x="952.0" y="655.0" font-size="10.0" fill="#0f766e" text-anchor="start" font-weight="600" >28.6 V/kV sense-loop pickup</text>
+<rect x="1196.0" y="512.0" width="380.0" height="260.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1" />
+<text x="1208.0" y="532.0" font-size="12.2" fill="#6d28d9" text-anchor="start" font-weight="700" >n = 1 — vortex · 532.5 kHz · 28.8 %</text>
+<text x="1208.0" y="547.0" font-size="9.8" fill="#64748b" text-anchor="start" font-weight="400" >circularly polarised travelling wave</text>
+<circle cx="1272.0" cy="648.0" r="15.0" fill="#eef4ff" stroke="#3b82f6" stroke-width="1" />
+<line x1="1272.0" y1="631.0" x2="1272.0" y2="592.0" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<line x1="1280.5" y1="633.3" x2="1300.0" y2="599.5" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<line x1="1286.7" y1="639.5" x2="1320.5" y2="620.0" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<line x1="1289.0" y1="648.0" x2="1328.0" y2="648.0" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<line x1="1286.7" y1="656.5" x2="1320.5" y2="676.0" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<line x1="1280.5" y1="662.7" x2="1300.0" y2="696.5" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<line x1="1272.0" y1="665.0" x2="1272.0" y2="704.0" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<line x1="1263.5" y1="662.7" x2="1244.0" y2="696.5" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<line x1="1257.3" y1="656.5" x2="1223.5" y2="676.0" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<line x1="1255.0" y1="648.0" x2="1216.0" y2="648.0" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<line x1="1257.3" y1="639.5" x2="1223.5" y2="620.0" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<line x1="1263.5" y1="633.3" x2="1244.0" y2="599.5" stroke="#94a3b8" stroke-width="2.0" stroke-linecap="butt" />
+<g><animateTransform attributeName="transform" type="rotate" from="0 1272 648" to="360 1272 648" dur="1.5s" repeatCount="indefinite"/>
+<line x1="1272.0" y1="648.0" x2="1318.0" y2="648.0" stroke="#6d28d9" stroke-width="3.2" stroke-linecap="butt" />
+<line x1="1272.0" y1="648.0" x2="1226.0" y2="648.0" stroke="#6d28d9" stroke-width="3.2" stroke-linecap="butt" />
+<polygon points="1326,648 1314,642 1314,654" fill="#6d28d9"/>
+<polygon points="1218,648 1230,642 1230,654" fill="#6d28d9"/>
+<circle cx="1272.0" cy="648.0" r="4.0" fill="#6d28d9" stroke="none" stroke-width="1" />
+<path d="M1282.6,618.9 L1285.6,620.1 L1288.4,621.7 L1291.1,623.6 L1293.5,625.7 L1295.7,628.1 L1297.7,630.7 L1299.4,633.4 L1300.7,636.4 L1301.8,639.5 L1302.5,642.6 L1302.9,645.8 L1303.0,649.1 L1302.7,652.3 L1302.1,655.5 L1301.1,658.6 L1299.9,661.6 L1298.3,664.4 L1296.4,667.1 L1294.3,669.5 L1291.9,671.7 L1289.3,673.7 L1286.6,675.4 L1283.6,676.7 L1280.5,677.8 L1277.4,678.5 L1274.2,678.9 L1270.9,679.0 L1267.7,678.7 L1264.5,678.1 L1261.4,677.1 L1258.4,675.9 L1255.6,674.3 L1252.9,672.4 L1250.5,670.3 L1248.3,667.9 L1246.3,665.3 L1244.6,662.6 L1243.3,659.6 L1242.2,656.5 L1241.5,653.4 L1241.1,650.2 L1241.0,646.9 L1241.3,643.7 L1241.9,640.5 L1242.9,637.4 L1244.1,634.4 L1245.7,631.6 L1247.6,628.9 L1249.7,626.5 L1252.1,624.3" fill="none" stroke="#6d28d9" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="1259.0,618.5 1245.9,621.6 1253.6,630.8" fill="#6d28d9"/>
+</g>
+<text x="1272.0" y="730.0" font-size="9.6" fill="#6d28d9" text-anchor="middle" font-weight="600" >B rotates in the bore</text>
+<text x="1348.0" y="560.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >transverse B rotates in the bore</text>
+<text x="1348.0" y="579.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >at 532.5 kHz = 31.95 × 10⁶ rpm</text>
+<text x="1348.0" y="598.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >null-free along the axis</text>
+<text x="1348.0" y="617.0" font-size="10.0" fill="#0f172a" text-anchor="start" font-weight="400" >90° in space + 90° in time</text>
+<text x="1348.0" y="636.0" font-size="10.0" fill="#6d28d9" text-anchor="start" font-weight="600" >→ one handedness (n = ±1)</text>
+<text x="804.0" y="798.0" font-size="10.5" fill="#0f172a" text-anchor="start" font-weight="600" >initial pulse energy per eigenmode (%) — selected drive B (90° dual quadrature)</text>
+<rect x="840.0" y="818.0" width="34.0" height="82.0" rx="0" fill="#0f766e" stroke="none" stroke-width="0" />
+<text x="857.0" y="813.0" font-size="9.6" fill="#0f172a" text-anchor="middle" font-weight="700" >41.0</text>
+<text x="857.0" y="915.0" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="700" >n = 0</text>
+<text x="857.0" y="927.0" font-size="8.6" fill="#64748b" text-anchor="middle" font-weight="400" >591.3</text>
+<rect x="902.0" y="842.4" width="34.0" height="57.6" rx="0" fill="#6d28d9" stroke="none" stroke-width="0" />
+<text x="919.0" y="837.4" font-size="9.6" fill="#0f172a" text-anchor="middle" font-weight="700" >28.8</text>
+<text x="919.0" y="915.0" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="700" >n = 1</text>
+<text x="919.0" y="927.0" font-size="8.6" fill="#64748b" text-anchor="middle" font-weight="400" >532.5</text>
+<text x="981.0" y="895.0" font-size="9.6" fill="#64748b" text-anchor="middle" font-weight="400" >0.0</text>
+<text x="981.0" y="915.0" font-size="10.2" fill="#64748b" text-anchor="middle" font-weight="700" >n = 2</text>
+<text x="981.0" y="927.0" font-size="8.6" fill="#64748b" text-anchor="middle" font-weight="400" >436.6</text>
+<rect x="1026.0" y="880.2" width="34.0" height="19.8" rx="0" fill="#94a3b8" stroke="none" stroke-width="0" />
+<text x="1043.0" y="875.2" font-size="9.6" fill="#0f172a" text-anchor="middle" font-weight="700" >9.9</text>
+<text x="1043.0" y="915.0" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="700" >n = 3</text>
+<text x="1043.0" y="927.0" font-size="8.6" fill="#64748b" text-anchor="middle" font-weight="400" >374.5</text>
+<rect x="1088.0" y="871.4" width="34.0" height="28.6" rx="0" fill="#94a3b8" stroke="none" stroke-width="0" />
+<text x="1105.0" y="866.4" font-size="9.6" fill="#0f172a" text-anchor="middle" font-weight="700" >14.3</text>
+<text x="1105.0" y="915.0" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="700" >n = 4</text>
+<text x="1105.0" y="927.0" font-size="8.6" fill="#64748b" text-anchor="middle" font-weight="400" >339.8</text>
+<rect x="1150.0" y="888.0" width="34.0" height="12.0" rx="0" fill="#94a3b8" stroke="none" stroke-width="0" />
+<text x="1167.0" y="883.0" font-size="9.6" fill="#0f172a" text-anchor="middle" font-weight="700" >6.0</text>
+<text x="1167.0" y="915.0" font-size="10.2" fill="#0f172a" text-anchor="middle" font-weight="700" >n = 5</text>
+<text x="1167.0" y="927.0" font-size="8.6" fill="#64748b" text-anchor="middle" font-weight="400" >322.3</text>
+<text x="1229.0" y="895.0" font-size="9.6" fill="#64748b" text-anchor="middle" font-weight="400" >0.0</text>
+<text x="1229.0" y="915.0" font-size="10.2" fill="#64748b" text-anchor="middle" font-weight="700" >n = 6</text>
+<text x="1229.0" y="927.0" font-size="8.6" fill="#64748b" text-anchor="middle" font-weight="400" >316.9</text>
+<line x1="832.0" y1="900.0" x2="1262.0" y2="900.0" stroke="#94a3b8" stroke-width="1.2" stroke-linecap="butt" />
+<text x="1043.0" y="848.0" font-size="9.6" fill="#b91c1c" text-anchor="middle" font-weight="600" >exact nulls: n = 2, 6</text>
+<text x="804.0" y="950.0" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="400" >n = 0 + n = 1 = 69.8 % of the injected energy; the rest sits in n = 3, 4, 5.</text>
+<text x="804.0" y="965.5" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="400" >A third launcher at 120° would cancel n = 0 exactly (0.0 %) — the bore keeps 58.7 % circular n = 1 + 29.2 % n = 4 + 12.2 % n = 5.</text>
+<text x="804.0" y="981.0" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="400" >A 180° push-pull pair also kills n = 0 (0.0 %) and leaves a standing n = 1 (64.5 %).</text>
+<text x="804.0" y="996.5" font-size="9.9" fill="#64748b" text-anchor="start" font-weight="400" >No straps anywhere: all 24 rail capacitors active, C₁₂ (30°) symmetry intact.</text>
+<rect x="16.0" y="1010.0" width="1568.0" height="108.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1" />
+<text x="28.0" y="1032.0" font-size="10.8" fill="#0f172a" text-anchor="start" font-weight="600" >SHOT TIMELINE (time compressed in the animation) — Master fires → Slave fires at T/4 → ring-down</text>
+<text x="1576.0" y="1032.0" font-size="9.6" fill="#64748b" text-anchor="end" font-weight="400" >loop: 8 s</text>
+<rect x="36.0" y="1040.0" width="434.0" height="62.0" rx="6" fill="#ffffff" stroke="#15803d" stroke-width="1.6" />
+<g><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.5210;0.5270;0.5550;1" dur="8.0s" repeatCount="indefinite"/><rect x="36.0" y="1040.0" width="434.0" height="62.0" rx="6" fill="none" stroke="#15803d" stroke-width="3.2" /></g>
+<text x="50.0" y="1063.0" font-size="12.2" fill="#15803d" text-anchor="start" font-weight="700" >t = 0 · MASTER (L1) fires</text>
+<text x="50.0" y="1082.0" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="400" >clamped ≈ 2 kV into A1 → B4</text>
+<rect x="520.0" y="1040.0" width="460.0" height="62.0" rx="6" fill="#ffffff" stroke="#6d28d9" stroke-width="1.6" />
+<g><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.6398;0.6458;0.6738;1" dur="8.0s" repeatCount="indefinite"/><rect x="520.0" y="1040.0" width="460.0" height="62.0" rx="6" fill="none" stroke="#6d28d9" stroke-width="3.2" /></g>
+<text x="534.0" y="1063.0" font-size="12.2" fill="#6d28d9" text-anchor="start" font-weight="700" >t = T/4 = 469.5 ns · SLAVE (L2) fires</text>
+<text x="534.0" y="1082.0" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="400" >trigger pin → gap → iris → A4 → B7</text>
+<rect x="1030.0" y="1040.0" width="390.0" height="62.0" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.6" />
+<g><animate attributeName="opacity" values="0;0;0.95;0.45;0" keyTimes="0;0.652;0.672;0.88;1" dur="8.0s" repeatCount="indefinite"/><rect x="1030.0" y="1040.0" width="390.0" height="62.0" rx="6" fill="none" stroke="#0f766e" stroke-width="3.2" /></g>
+<text x="1044.0" y="1063.0" font-size="12.2" fill="#0f766e" text-anchor="start" font-weight="700" >0.377 ms · RING-DOWN</text>
+<text x="1044.0" y="1082.0" font-size="9.9" fill="#0f172a" text-anchor="start" font-weight="400" >2Q/ω at 591.3 kHz (Q ≈ 700) = 223 cycles</text>
+<line x1="474.0" y1="1071.0" x2="510.0" y2="1071.0" stroke="#0f172a" stroke-width="1.6" stroke-linecap="butt" />
+<polygon points="516,1071 506,1066 506,1076" fill="#0f172a"/>
+<line x1="984.0" y1="1071.0" x2="1020.0" y2="1071.0" stroke="#0f172a" stroke-width="1.6" stroke-linecap="butt" />
+<polygon points="1026,1071 1016,1066 1016,1076" fill="#0f172a"/>
+<text x="1436.0" y="1058.0" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="700" class="mono" >T = 1877.9 ns</text>
+<text x="1436.0" y="1073.0" font-size="9.2" fill="#64748b" text-anchor="start" font-weight="400" >(532.5 kHz, n = 1)</text>
+<text x="1436.0" y="1088.0" font-size="10.2" fill="#0f172a" text-anchor="start" font-weight="700" class="mono" >T/4 = 469.5 ns</text>
+</svg>
